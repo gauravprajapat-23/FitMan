@@ -1,0 +1,1045 @@
+[
+  {
+    "id": "exercise_push_up",
+    "name": "Push-Up",
+    "aliases": [
+      "standard press up",
+      "floor pushup"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders",
+      "muscle_core"
+    ],
+    "instructions": "Place your hands just wider than your shoulders and extend your legs behind you. Keep your trunk steady as you bend your elbows and lower your chest toward the floor. Press back up with control.",
+    "cautions": "Use a smaller comfortable range or an incline if needed. Avoid letting your lower back sag."
+  },
+  {
+    "id": "exercise_incline_push_up",
+    "name": "Incline Push-Up",
+    "aliases": [
+      "elevated hands pushup",
+      "incline press up"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders",
+      "muscle_core"
+    ],
+    "instructions": "Place both hands on a sturdy raised surface and walk your feet back until your body forms a straight line. Lower toward the surface by bending your elbows, then press away evenly.",
+    "cautions": "Check that the surface cannot move or tip. Do not use a loose chair or unstable furniture."
+  },
+  {
+    "id": "exercise_kneeling_push_up",
+    "name": "Kneeling Push-Up",
+    "aliases": [
+      "knee press up",
+      "modified pushup"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders",
+      "muscle_core"
+    ],
+    "instructions": "Support yourself on your hands and knees with a long line from knees to shoulders. Bend your elbows to lower your chest toward the floor, then press upward without shifting your hips backward.",
+    "cautions": "Use padding for your knees if desired and keep your shoulders away from your ears."
+  },
+  {
+    "id": "exercise_decline_push_up",
+    "name": "Decline Push-Up",
+    "aliases": [
+      "feet elevated pushup",
+      "decline press up"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_shoulders",
+      "muscle_arms",
+      "muscle_core"
+    ],
+    "instructions": "Place your toes on a low stable platform and your hands on the floor. Keep your body aligned while lowering your chest and pressing back to the starting position.",
+    "cautions": "Choose a secure platform and a modest elevation. Avoid dropping your head or arching your lower back."
+  },
+  {
+    "id": "exercise_barbell_bench_press",
+    "name": "Barbell Bench Press",
+    "aliases": [
+      "flat barbell press",
+      "barbell chest press"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Lie on a flat bench with your feet supported and hands slightly wider than shoulder-width on the bar. Unrack the bar, lower it toward the chest with control, and press it upward until your elbows are comfortably straight.",
+    "cautions": "Use a spotter or correctly set safety arms. Avoid bouncing the bar off the chest or forcing a painful range."
+  },
+  {
+    "id": "exercise_incline_barbell_bench_press",
+    "name": "Incline Barbell Bench Press",
+    "aliases": [
+      "incline barbell chest press",
+      "angled barbell bench press"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_shoulders",
+      "muscle_arms"
+    ],
+    "instructions": "Adjust the bench to a modest incline. Set your feet and shoulder blades securely, lower the bar toward your upper chest, then press upward without shrugging.",
+    "cautions": "Use a spotter or rack safeties. Adjust the bench and grip if your shoulders feel strained."
+  },
+  {
+    "id": "exercise_decline_barbell_bench_press",
+    "name": "Decline Barbell Bench Press",
+    "aliases": [
+      "decline barbell chest press",
+      "decline bar bench"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Secure your legs on a decline bench designed for pressing. Lower the unracked bar toward your chest at a controlled pace and press upward to the starting position.",
+    "cautions": "Use a proper decline rack, a spotter and safeties. Do not attempt this exercise if you cannot safely enter or exit the setup."
+  },
+  {
+    "id": "exercise_dumbbell_bench_press",
+    "name": "Dumbbell Bench Press",
+    "aliases": [
+      "flat dumbbell press",
+      "dumbbell chest press"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Lie on a flat bench while holding one dumbbell in each hand. Lower the weights alongside the chest, then press upward while keeping each forearm steady.",
+    "cautions": "Start with weights you can position and return safely. Avoid dropping the weights or letting the elbows drift far behind your body."
+  },
+  {
+    "id": "exercise_incline_dumbbell_bench_press",
+    "name": "Incline Dumbbell Bench Press",
+    "aliases": [
+      "incline dumbbell chest press",
+      "incline db press"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Sit back on a modestly inclined bench with a dumbbell in each hand. Bring the weights over the upper chest, lower them beside the body and press back up in a smooth path.",
+    "cautions": "Keep the bench stable and use a manageable load. Stop before your shoulders roll forward or feel strained."
+  },
+  {
+    "id": "exercise_decline_dumbbell_bench_press",
+    "name": "Decline Dumbbell Bench Press",
+    "aliases": [
+      "decline db press",
+      "decline dumbbell chest press"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Set up on a decline bench with leg supports and a dumbbell in each hand. Lower the dumbbells toward the sides of your chest and press them up together.",
+    "cautions": "Use assistance getting into and out of position if needed. Use a load you can safely control throughout."
+  },
+  {
+    "id": "exercise_dumbbell_floor_press",
+    "name": "Dumbbell Floor Press",
+    "aliases": [
+      "floor db press",
+      "lying dumbbell floor press"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Lie on the floor with knees bent and a dumbbell in each hand. Lower your upper arms gently to the floor, then press the dumbbells above your chest without lifting your hips.",
+    "cautions": "Avoid slamming your elbows into the floor. Place and remove weights with care."
+  },
+  {
+    "id": "exercise_dumbbell_chest_fly",
+    "name": "Dumbbell Chest Fly",
+    "aliases": [
+      "flat dumbbell fly",
+      "db chest fly"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Lie on a bench with dumbbells above your chest and elbows softly bent. Open your arms in a wide arc to a comfortable depth, then bring the weights back toward each other.",
+    "cautions": "Choose a light load and do not force the upper arms below a comfortable shoulder position."
+  },
+  {
+    "id": "exercise_incline_dumbbell_fly",
+    "name": "Incline Dumbbell Fly",
+    "aliases": [
+      "incline db fly",
+      "inclined chest fly"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Lie back on an inclined bench and hold light dumbbells over your chest. Keep a gentle elbow bend as you open your arms, then bring them together using the same arc.",
+    "cautions": "Limit the stretch to a comfortable range and avoid turning the fly into a heavy press."
+  },
+  {
+    "id": "exercise_machine_chest_press",
+    "name": "Machine Chest Press",
+    "aliases": [
+      "seated chest press",
+      "selectorized chest press"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Adjust the seat so the handles line up near chest height. Sit with your back supported, press the handles forward, then return them slowly toward the chest.",
+    "cautions": "Check the seat adjustment and weight pin. Avoid reaching so far back that your shoulders lose their supported position."
+  },
+  {
+    "id": "exercise_pec_deck_fly",
+    "name": "Pec Deck Fly",
+    "aliases": [
+      "butterfly machine",
+      "machine pec fly"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Adjust the seat and position your arms against the machine handles or pads as designed. Draw your arms together in front of your chest, then open them slowly to the starting position.",
+    "cautions": "Set a starting position that does not pull your shoulders too far backward. Do not let the weight stack slam."
+  },
+  {
+    "id": "exercise_standing_cable_chest_fly",
+    "name": "Standing Cable Chest Fly",
+    "aliases": [
+      "cable crossover",
+      "standing cable fly"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_chest"
+    ],
+    "secondary": [
+      "muscle_shoulders",
+      "muscle_core"
+    ],
+    "instructions": "Stand centered between two cable towers with a handle in each hand and a staggered stance. Keep your elbows softly bent, draw the handles together in front of your chest, then return slowly.",
+    "cautions": "Maintain a stable stance and a modest stretch. Avoid using your lower back or body momentum to move the handles."
+  },
+  {
+    "id": "exercise_pull_up",
+    "name": "Pull-Up",
+    "aliases": [
+      "overhand pullup",
+      "pronated grip pull up"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders",
+      "muscle_core"
+    ],
+    "instructions": "Grip a secure overhead bar with palms facing away. Start from a controlled hang, pull your chest toward the bar, then lower smoothly to your comfortable starting position.",
+    "cautions": "Use a stable step to reach the bar safely. Choose an assisted variation if you cannot lower with control; avoid swinging."
+  },
+  {
+    "id": "exercise_chin_up",
+    "name": "Chin-Up",
+    "aliases": [
+      "underhand pullup",
+      "supinated grip pull up"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders",
+      "muscle_core"
+    ],
+    "instructions": "Grip a secure overhead bar with palms facing toward you. Draw your elbows down to bring your chin toward the bar, then lower under control.",
+    "cautions": "Do not kick or jerk your body upward. Use assistance if the movement strains your elbows or shoulders."
+  },
+  {
+    "id": "exercise_assisted_pull_up",
+    "name": "Assisted Pull-Up",
+    "aliases": [
+      "counterweight pullup",
+      "machine assisted pull up"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "assisted",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Set the assistance on an assisted pull-up machine and mount its support as directed. Grip the overhead handles, pull upward and slowly return to the starting position.",
+    "cautions": "On most counterweight machines more selected assistance makes the exercise easier. Check the machine instructions and step off carefully."
+  },
+  {
+    "id": "exercise_inverted_row",
+    "name": "Inverted Row",
+    "aliases": [
+      "body row",
+      "horizontal bodyweight row"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders",
+      "muscle_core"
+    ],
+    "instructions": "Hold a secure fixed bar at a suitable height and position your body beneath it. Keep your trunk steady, pull your chest toward the bar, then lower until your arms are comfortably extended.",
+    "cautions": "Test that the bar is locked and cannot roll. Bend your knees or raise the bar to make the movement easier."
+  },
+  {
+    "id": "exercise_barbell_bent_over_row",
+    "name": "Barbell Bent-Over Row",
+    "aliases": [
+      "bent barbell row",
+      "overhand barbell row"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders",
+      "muscle_core"
+    ],
+    "instructions": "Grip the bar with palms down and hinge at the hips with softly bent knees. Pull the bar toward your lower ribs while keeping your trunk steady, then lower slowly.",
+    "cautions": "Use a load that allows you to maintain a comfortable back position. Avoid bouncing or rising upright to finish the pull."
+  },
+  {
+    "id": "exercise_underhand_barbell_row",
+    "name": "Underhand Barbell Row",
+    "aliases": [
+      "supinated barbell row",
+      "reverse grip bent over row"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_core"
+    ],
+    "instructions": "Hold a barbell with palms facing forward. Hinge at your hips, draw your elbows back to bring the bar toward your waist, and return smoothly without changing your torso angle.",
+    "cautions": "Keep your wrists comfortable and use a manageable load. Do not jerk the bar or force a painful elbow position."
+  },
+  {
+    "id": "exercise_pendlay_row",
+    "name": "Pendlay Row",
+    "aliases": [
+      "barbell row from floor",
+      "dead stop barbell row"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_core"
+    ],
+    "instructions": "Set the bar on the floor or suitable blocks and hinge toward it with a steady trunk. Pull toward your lower chest, lower under control, and reset the bar fully before the next repetition.",
+    "cautions": "Use a manageable load and adequate bar height. Avoid rounding your back or repeatedly yanking the bar off the floor."
+  },
+  {
+    "id": "exercise_single_arm_dumbbell_row",
+    "name": "Single-Arm Dumbbell Row",
+    "aliases": [
+      "one arm db row",
+      "bench supported dumbbell row"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders",
+      "muscle_core"
+    ],
+    "instructions": "Brace one hand on a stable bench and hold a dumbbell in the other hand. Pull the weight toward your hip without rotating your trunk, then lower it until your arm is comfortably extended.",
+    "cautions": "Keep the support bench secure and your torso steady. Avoid twisting to lift a weight that is too heavy."
+  },
+  {
+    "id": "exercise_chest_supported_dumbbell_row",
+    "name": "Chest-Supported Dumbbell Row",
+    "aliases": [
+      "incline bench dumbbell row",
+      "prone db row"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Lie chest-down on an inclined bench with a dumbbell hanging in each hand. Draw your elbows back alongside your ribs and lower the dumbbells slowly while keeping your chest against the bench.",
+    "cautions": "Set the bench high enough for the dumbbells to clear the floor. Avoid shrugging the weights up toward your ears."
+  },
+  {
+    "id": "exercise_seated_cable_row",
+    "name": "Seated Cable Row",
+    "aliases": [
+      "low pulley row",
+      "seated pulley row"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Sit at a low cable row station with feet braced and your trunk upright. Pull the handle toward your waist while drawing your elbows back, then extend your arms slowly.",
+    "cautions": "Do not rock your trunk backward and forward to move the weight. Keep your feet firmly supported."
+  },
+  {
+    "id": "exercise_single_arm_cable_row",
+    "name": "Single-Arm Cable Row",
+    "aliases": [
+      "unilateral seated cable row",
+      "one arm pulley row"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders",
+      "muscle_core"
+    ],
+    "instructions": "Sit securely facing a low cable pulley with one handle. Pull the handle toward your side, keep shoulders square, and return slowly; repeat on the other side.",
+    "cautions": "Avoid twisting or leaning with each repetition. Adjust the load so the cable does not pull you forward."
+  },
+  {
+    "id": "exercise_machine_seated_row",
+    "name": "Machine Seated Row",
+    "aliases": [
+      "selectorized row",
+      "chest pad row machine"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Adjust the machine seat and chest support to reach the handles comfortably. Draw the handles toward your ribs and return them slowly while remaining supported.",
+    "cautions": "Check that the pads support your trunk. Avoid shrugging or moving beyond a comfortable shoulder range."
+  },
+  {
+    "id": "exercise_wide_grip_lat_pulldown",
+    "name": "Wide-Grip Lat Pulldown",
+    "aliases": [
+      "wide grip cable pulldown",
+      "overhand lat pull down"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_shoulders"
+    ],
+    "instructions": "Set the thigh pad and hold the bar with palms away and a comfortably wide grip. Draw the bar down in front of your upper chest, then let it rise slowly.",
+    "cautions": "Avoid pulling behind your neck or leaning far backward. Select a width and range that feel comfortable."
+  },
+  {
+    "id": "exercise_neutral_grip_lat_pulldown",
+    "name": "Neutral-Grip Lat Pulldown",
+    "aliases": [
+      "parallel grip pulldown",
+      "v handle pulldown"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms"
+    ],
+    "instructions": "Secure your thighs under the pad and grip a parallel-handle attachment. Pull your elbows down alongside your body, then extend your arms smoothly as the handle rises.",
+    "cautions": "Keep your body steady and maintain a comfortable shoulder range. Do not release the handle abruptly."
+  },
+  {
+    "id": "exercise_underhand_lat_pulldown",
+    "name": "Underhand Lat Pulldown",
+    "aliases": [
+      "reverse grip pulldown",
+      "supinated cable pulldown"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms"
+    ],
+    "instructions": "Sit beneath a lat pulldown bar with palms facing toward you. Pull the bar toward your upper chest with elbows drawing downward, then return it slowly.",
+    "cautions": "Use a grip that does not strain your wrists or elbows. Avoid jerking the bar or drawing it behind your neck."
+  },
+  {
+    "id": "exercise_single_arm_lat_pulldown",
+    "name": "Single-Arm Lat Pulldown",
+    "aliases": [
+      "unilateral lat pulldown",
+      "one arm cable pulldown"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_core"
+    ],
+    "instructions": "Sit securely facing a high cable pulley and grasp a single handle. Bring your elbow down toward your side, then extend the arm under control before changing sides.",
+    "cautions": "Keep your trunk relatively still. Avoid letting the cable twist or yank your shoulder upward."
+  },
+  {
+    "id": "exercise_straight_arm_pulldown",
+    "name": "Straight-Arm Pulldown",
+    "aliases": [
+      "cable lat pullover",
+      "straight arm cable pull"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_back"
+    ],
+    "secondary": [
+      "muscle_shoulders",
+      "muscle_core"
+    ],
+    "instructions": "Stand facing a high pulley and hold a straight bar with a small elbow bend. Sweep the bar down toward your thighs without substantially changing your elbow angle, then return slowly.",
+    "cautions": "Use a light controlled load. Avoid arching your back or reaching overhead beyond your comfortable range."
+  },
+  {
+    "id": "exercise_standing_dumbbell_shoulder_press",
+    "name": "Standing Dumbbell Shoulder Press",
+    "aliases": [
+      "standing db overhead press",
+      "dumbbell military press"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_core"
+    ],
+    "instructions": "Stand with a dumbbell at each shoulder and your feet firmly planted. Press both weights overhead in a comfortable path and lower them back to shoulder height.",
+    "cautions": "Keep your ribs and hips steady instead of leaning back. Use weights you can return safely."
+  },
+  {
+    "id": "exercise_seated_dumbbell_shoulder_press",
+    "name": "Seated Dumbbell Shoulder Press",
+    "aliases": [
+      "seated db overhead press",
+      "seated db shoulder press"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_arms"
+    ],
+    "instructions": "Sit on a stable bench with a dumbbell at each shoulder. Press the weights overhead with controlled movement, then lower them to the starting position.",
+    "cautions": "Adjust the bench for support and avoid excessive lower-back arching. Choose a manageable load."
+  },
+  {
+    "id": "exercise_arnold_press",
+    "name": "Arnold Press",
+    "aliases": [
+      "rotating shoulder press",
+      "arnold dumbbell press"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_arms"
+    ],
+    "instructions": "Hold dumbbells near the front of your shoulders with palms facing you. Press upward as you rotate the hands outward, then reverse the motion smoothly on the way down.",
+    "cautions": "Use a lighter load than a non-rotating press if needed. Do not force a rotation that feels uncomfortable."
+  },
+  {
+    "id": "exercise_standing_barbell_overhead_press",
+    "name": "Standing Barbell Overhead Press",
+    "aliases": [
+      "standing strict press",
+      "barbell military press"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_core"
+    ],
+    "instructions": "Hold the bar near the front of your shoulders with a comfortable grip. Brace your trunk, press upward, then lower the bar to the shoulders while keeping your stance steady.",
+    "cautions": "Use a rack and a manageable load. Avoid leaning far backward or lowering behind your neck."
+  },
+  {
+    "id": "exercise_seated_barbell_overhead_press",
+    "name": "Seated Barbell Overhead Press",
+    "aliases": [
+      "seated barbell military press",
+      "seated strict press"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_arms"
+    ],
+    "instructions": "Set a supported bench in a suitable rack. Sit firmly with the bar at the front of shoulder height, press upward, and lower carefully to the starting position.",
+    "cautions": "Set appropriate rack safeties or use a spotter. Avoid forcing an uncomfortable grip or range."
+  },
+  {
+    "id": "exercise_machine_shoulder_press",
+    "name": "Machine Shoulder Press",
+    "aliases": [
+      "selectorized shoulder press",
+      "machine overhead press"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_arms"
+    ],
+    "instructions": "Adjust the seat so the handles begin at a comfortable shoulder level. Keep your torso supported, press upward along the machine path, and return smoothly.",
+    "cautions": "Check machine settings before lifting. Avoid dropping the weight stack or forcing the shoulders into a deep starting position."
+  },
+  {
+    "id": "exercise_dumbbell_lateral_raise",
+    "name": "Dumbbell Lateral Raise",
+    "aliases": [
+      "db side raise",
+      "dumbbell side raise"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Stand holding dumbbells by your sides with elbows softly bent. Raise your arms outward in a comfortable arc toward shoulder height and lower slowly.",
+    "cautions": "Use light weights and avoid swinging, shrugging or forcing your arms higher than feels comfortable."
+  },
+  {
+    "id": "exercise_cable_lateral_raise",
+    "name": "Cable Lateral Raise",
+    "aliases": [
+      "low pulley side raise",
+      "cable side raise"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Stand beside a low pulley and grasp its handle with the hand farther from the pulley. Raise your arm outward with a soft elbow bend and lower it smoothly before switching sides.",
+    "cautions": "Stand securely so the cable cannot pull you off balance. Use a light load and a comfortable range."
+  },
+  {
+    "id": "exercise_machine_lateral_raise",
+    "name": "Machine Lateral Raise",
+    "aliases": [
+      "selectorized side raise",
+      "lateral deltoid machine"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Adjust the machine so its pads or handles align with your upper arms as designed. Lift your arms outward and return them slowly while keeping your torso supported.",
+    "cautions": "Check seat and pad position before beginning. Avoid shrugging or forcing an uncomfortable range."
+  },
+  {
+    "id": "exercise_leaning_cable_lateral_raise",
+    "name": "Leaning Cable Lateral Raise",
+    "aliases": [
+      "lean away cable raise",
+      "leaning pulley side raise"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Stand beside a low pulley with your free hand holding a secure support. Lean slightly away while staying stable, raise the other arm outward and lower it with control.",
+    "cautions": "Use only a stable hand support designed to hold your body weight. Keep the lean modest and avoid swinging."
+  },
+  {
+    "id": "exercise_dumbbell_front_raise",
+    "name": "Dumbbell Front Raise",
+    "aliases": [
+      "db front raise",
+      "alternating front dumbbell raise"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Hold a dumbbell in each hand in front of your thighs. Raise one or both arms forward to a comfortable height, then lower without changing your trunk position.",
+    "cautions": "Choose a light load and avoid leaning backward or shrugging to raise the weights."
+  },
+  {
+    "id": "exercise_barbell_front_raise",
+    "name": "Barbell Front Raise",
+    "aliases": [
+      "two hand bar front raise",
+      "bar front delt raise"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Stand with a barbell held in front of your thighs using a comfortable grip. Lift the bar forward in a smooth arc, then lower to the starting point.",
+    "cautions": "Use a light bar and keep your trunk steady. Avoid forcing the bar above a comfortable shoulder range."
+  },
+  {
+    "id": "exercise_seated_dumbbell_rear_delt_fly",
+    "name": "Seated Dumbbell Rear Delt Fly",
+    "aliases": [
+      "seated reverse db fly",
+      "seated bent over lateral raise"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_back"
+    ],
+    "instructions": "Sit at the edge of a stable bench and lean forward comfortably with dumbbells beneath your shoulders. Open your arms outward with softly bent elbows, then lower slowly.",
+    "cautions": "Keep both feet supported. Use light weights and avoid jerking or rounding your spine to move the load."
+  },
+  {
+    "id": "exercise_standing_dumbbell_rear_delt_fly",
+    "name": "Standing Dumbbell Rear Delt Fly",
+    "aliases": [
+      "standing reverse db fly",
+      "bent over dumbbell lateral raise"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_core"
+    ],
+    "instructions": "Hinge at your hips with knees softly bent and dumbbells hanging below your shoulders. Raise your arms outward in a controlled arc, then lower them while keeping the same torso angle.",
+    "cautions": "Maintain a comfortable steady back position. Use light weights and avoid turning the movement into a swinging row."
+  },
+  {
+    "id": "exercise_reverse_pec_deck",
+    "name": "Reverse Pec Deck",
+    "aliases": [
+      "machine rear delt fly",
+      "reverse butterfly machine"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_back"
+    ],
+    "instructions": "Sit facing the chest pad on a machine designed for reverse fly movements. Hold the handles and move your arms outward and back, then return smoothly.",
+    "cautions": "Set the seat and handle position to allow a comfortable motion. Avoid pressing your shoulders too far behind your torso."
+  },
+  {
+    "id": "exercise_cable_rear_delt_fly",
+    "name": "Cable Rear Delt Fly",
+    "aliases": [
+      "standing cable reverse fly",
+      "cross cable rear delt fly"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_core"
+    ],
+    "instructions": "Face two cable pulleys and hold the opposite attachments with arms in front of you. Open your arms outward in a comfortable arc, then return slowly without rotating your trunk.",
+    "cautions": "Choose a light load and adjust pulley heights to keep the cables clear of your face and body."
+  },
+  {
+    "id": "exercise_cable_face_pull",
+    "name": "Cable Face Pull",
+    "aliases": [
+      "rope face pull",
+      "high pulley face pull"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_shoulders"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_arms"
+    ],
+    "instructions": "Set a rope attachment near upper-chest to face height. Stand steadily, draw the rope toward your face with elbows moving outward, and return under control.",
+    "cautions": "Use light resistance and keep the rope clear of your face. Avoid forcing your hands or elbows into an uncomfortable position."
+  }
+]

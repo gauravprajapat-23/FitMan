@@ -9,9 +9,11 @@ class HomeScreen extends StatefulWidget {
     super.key,
     required this.database,
     required this.onProfile,
+    required this.onExercises,
   });
   final AppDatabase database;
   final VoidCallback onProfile;
+  final VoidCallback onExercises;
 
   @override
   State<HomeScreen> createState() => _HomeScreenState();
@@ -84,6 +86,12 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
                 const SizedBox(height: 12),
               ],
+              FilledButton.icon(
+                onPressed: widget.onExercises,
+                icon: const Icon(Icons.fitness_center),
+                label: const Text('Exercise library'),
+              ),
+              const SizedBox(height: 20),
               _Activity(database: widget.database),
               const SizedBox(height: 20),
               OutlinedButton.icon(

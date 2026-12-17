@@ -1,0 +1,947 @@
+[
+  {
+    "id": "exercise_bodyweight_squat",
+    "name": "Bodyweight Squat",
+    "aliases": [
+      "air squat",
+      "unloaded squat"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Stand with feet comfortably apart. Bend at the knees and hips, lower as far as you can control, then stand by pressing through the whole foot.",
+    "cautions": "Keep knees moving in line with the feet. Use a stable support if balance is limited."
+  },
+  {
+    "id": "exercise_goblet_squat",
+    "name": "Goblet Squat",
+    "aliases": [
+      "goblet dumbbell squat"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Hold one dumbbell close to your chest. Bend your hips and knees together, pause briefly at a comfortable depth, then rise without shifting onto the toes.",
+    "cautions": "Choose a manageable dumbbell and set it down safely before losing control."
+  },
+  {
+    "id": "exercise_barbell_back_squat",
+    "name": "Barbell Back Squat",
+    "aliases": [
+      "back squat"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core",
+      "muscle_back"
+    ],
+    "instructions": "Set the bar on your upper back using a rack. Brace your trunk, bend your hips and knees to a controlled depth, and drive back to standing before re-racking.",
+    "cautions": "Set rack safety stops at an appropriate height; avoid attempting a difficult load without suitable supervision."
+  },
+  {
+    "id": "exercise_barbell_front_squat",
+    "name": "Barbell Front Squat",
+    "aliases": [
+      "front squat"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core",
+      "muscle_back"
+    ],
+    "instructions": "Support the bar across the front of your shoulders in a front-rack position. Keep your torso upright as you descend, then press through your feet to stand.",
+    "cautions": "Use a rack with safety stops and a comfortable grip; do not force wrist or shoulder positions."
+  },
+  {
+    "id": "exercise_dumbbell_front_squat",
+    "name": "Dumbbell Front Squat",
+    "aliases": [
+      "double dumbbell squat"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Bring a dumbbell to each shoulder, stand steadily, then bend your hips and knees. Rise with your chest tall and lower the dumbbells safely when finished.",
+    "cautions": "Use a load that permits a stable shoulder hold and a smooth descent."
+  },
+  {
+    "id": "exercise_dumbbell_sumo_squat",
+    "name": "Dumbbell Sumo Squat",
+    "aliases": [
+      "wide stance dumbbell squat"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Stand in a comfortably wide stance with toes angled outward. Hold one dumbbell between your hands, lower it by bending the knees and hips, then stand tall.",
+    "cautions": "Avoid forcing the stance wider than your hips tolerate; keep knees tracking with the toes."
+  },
+  {
+    "id": "exercise_bodyweight_split_squat",
+    "name": "Bodyweight Split Squat",
+    "aliases": [
+      "stationary lunge"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Take a staggered stance and keep both feet planted. Bend both knees to lower vertically, then push through the front foot to return to the starting height.",
+    "cautions": "Keep a stable base and choose a depth that allows balance and control."
+  },
+  {
+    "id": "exercise_dumbbell_split_squat",
+    "name": "Dumbbell Split Squat",
+    "aliases": [
+      "weighted split squat"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Hold dumbbells beside your thighs in a staggered stance. Lower by bending both knees, then rise smoothly through the front foot. Repeat on both sides.",
+    "cautions": "Keep the front heel grounded and do not let the weights swing."
+  },
+  {
+    "id": "exercise_dumbbell_rear_foot_elevated_split_squat",
+    "name": "Dumbbell Rear-Foot-Elevated Split Squat",
+    "aliases": [
+      "dumbbell Bulgarian split squat",
+      "Bulgarian split squat"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Place the top of your rear foot on a stable low bench. With dumbbells at your sides, bend the front knee and hip to lower, then press through the front foot.",
+    "cautions": "Test the bench stability and balance without weights first; use a comfortable hip and ankle range."
+  },
+  {
+    "id": "exercise_bodyweight_reverse_lunge",
+    "name": "Bodyweight Reverse Lunge",
+    "aliases": [
+      "backward lunge"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "From standing, step one foot backward and bend both knees. Press through the forward foot to return to standing, then alternate as desired.",
+    "cautions": "Step back only far enough to maintain balance; avoid striking the rear knee on the floor."
+  },
+  {
+    "id": "exercise_dumbbell_reverse_lunge",
+    "name": "Dumbbell Reverse Lunge",
+    "aliases": [
+      "weighted reverse lunge"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Hold dumbbells at your sides. Step backward into a controlled lunge, then drive through the front foot to return to the starting stance.",
+    "cautions": "Keep the weights close to your body and reduce load if you wobble."
+  },
+  {
+    "id": "exercise_bodyweight_forward_lunge",
+    "name": "Bodyweight Forward Lunge",
+    "aliases": [
+      "forward stepping lunge"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Step forward with one leg and soften both knees as you lower. Push through the front foot to return to standing. Swap sides and repeat.",
+    "cautions": "Land gently and use a step length that allows your front knee to track steadily over the foot."
+  },
+  {
+    "id": "exercise_dumbbell_walking_lunge",
+    "name": "Dumbbell Walking Lunge",
+    "aliases": [
+      "weighted walking lunges"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Hold a dumbbell in each hand. Step forward into a lunge, rise, then bring the rear leg forward into the next controlled step.",
+    "cautions": "Use a clear path and stop before losing balance; avoid lengthening steps to compensate for fatigue."
+  },
+  {
+    "id": "exercise_bodyweight_lateral_lunge",
+    "name": "Bodyweight Lateral Lunge",
+    "aliases": [
+      "side lunge"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Step to one side, bend that knee and sit your hips back while keeping the other leg longer. Push through the bent-leg foot to return to center.",
+    "cautions": "Keep both feet grounded and choose a comfortable range instead of forcing the stretch."
+  },
+  {
+    "id": "exercise_bodyweight_step_up",
+    "name": "Bodyweight Step-Up",
+    "aliases": [
+      "unloaded step up"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Place one foot fully on a secure low step. Press through it to stand on the step, then step down under control. Change leading legs.",
+    "cautions": "Use a stable, non-slip platform rather than a chair or loose box."
+  },
+  {
+    "id": "exercise_dumbbell_step_up",
+    "name": "Dumbbell Step-Up",
+    "aliases": [
+      "weighted step-ups"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Hold dumbbells at your sides. Set one foot fully on a secure platform, stand up through that leg, and lower the other foot back to the floor.",
+    "cautions": "Choose a platform low enough that you avoid pushing off excessively with the trailing foot."
+  },
+  {
+    "id": "exercise_forward_step_down",
+    "name": "Forward Step-Down",
+    "aliases": [
+      "controlled heel tap"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Stand on a low step with one foot near the edge. Bend the supporting knee slowly until your opposite heel lightly approaches the floor, then return to standing.",
+    "cautions": "Start with a low, secure step and hold a rail if needed."
+  },
+  {
+    "id": "exercise_single_leg_sit_to_stand",
+    "name": "Single-Leg Sit-to-Stand",
+    "aliases": [
+      "single leg box squat"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Sit on a stable bench with one foot planted. Lean slightly forward and rise using that leg, then sit back with control. Switch sides.",
+    "cautions": "Use a higher bench or hand support if needed; do not drop abruptly to the seat."
+  },
+  {
+    "id": "exercise_wall_sit",
+    "name": "Wall Sit",
+    "aliases": [
+      "wall squat hold",
+      "isometric wall squat"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "timed",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Rest your back against a sturdy wall and slide down by bending your knees to a comfortable position. Hold while breathing normally, then stand carefully.",
+    "cautions": "Use a non-slip surface and stop rather than sliding down when the hold becomes difficult."
+  },
+  {
+    "id": "exercise_barbell_romanian_deadlift",
+    "name": "Barbell Romanian Deadlift",
+    "aliases": [
+      "barbell RDL"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_core"
+    ],
+    "instructions": "Hold the bar in front of your thighs. With soft knees, hinge at the hips and guide the bar down close to your legs; reverse the hinge to stand tall.",
+    "cautions": "Stop the descent when you can no longer maintain a steady trunk position; do not chase floor contact."
+  },
+  {
+    "id": "exercise_dumbbell_romanian_deadlift",
+    "name": "Dumbbell Romanian Deadlift",
+    "aliases": [
+      "dumbbell RDL"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_core"
+    ],
+    "instructions": "Hold dumbbells near your thighs. Push the hips back with slightly bent knees, lower the weights close to your legs, then extend the hips to stand.",
+    "cautions": "Keep the movement controlled and the dumbbells close rather than rounding forward to reach farther."
+  },
+  {
+    "id": "exercise_dumbbell_single_leg_romanian_deadlift",
+    "name": "Dumbbell Single-Leg Romanian Deadlift",
+    "aliases": [
+      "single-leg dumbbell RDL"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_core"
+    ],
+    "instructions": "Balance on one leg while holding a dumbbell. Hinge forward at the hip as the other leg reaches back, then return upright. Repeat on the other side.",
+    "cautions": "Use a light load and a hand support until your balance is reliable."
+  },
+  {
+    "id": "exercise_barbell_conventional_deadlift",
+    "name": "Barbell Conventional Deadlift",
+    "aliases": [
+      "conventional deadlift",
+      "deadlift"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_core",
+      "muscle_arms"
+    ],
+    "instructions": "Stand with the bar over the middle of your feet. Hinge and bend your knees to grasp it, brace, then extend hips and knees to stand. Lower it by reversing the movement.",
+    "cautions": "Learn the setup with a light load and avoid jerking the bar or lifting past your controlled range."
+  },
+  {
+    "id": "exercise_barbell_sumo_deadlift",
+    "name": "Barbell Sumo Deadlift",
+    "aliases": [
+      "sumo deadlift"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_core",
+      "muscle_arms"
+    ],
+    "instructions": "Take a comfortably wide stance and grasp the bar between your knees. Brace your trunk, press through your feet to stand, then lower the bar in control.",
+    "cautions": "Avoid forcing your hips into a very wide stance; keep the bar close and your feet firmly planted."
+  },
+  {
+    "id": "exercise_dumbbell_deadlift",
+    "name": "Dumbbell Deadlift",
+    "aliases": [
+      "dumbbell conventional deadlift"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_core"
+    ],
+    "instructions": "Stand with dumbbells held at your sides. Bend at the hips and knees to lower to a comfortable height, then extend both joints to stand.",
+    "cautions": "Place the weights on raised stable supports if the floor is beyond your comfortable reach."
+  },
+  {
+    "id": "exercise_barbell_good_morning",
+    "name": "Barbell Good Morning",
+    "aliases": [
+      "loaded good morning"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_core"
+    ],
+    "instructions": "Use a rack to place a light bar across your upper back. Soften your knees, hinge your hips backward, and return to upright by extending your hips.",
+    "cautions": "Use conservative resistance and a short controlled range while learning; rack the bar before fatigue affects your position."
+  },
+  {
+    "id": "exercise_cable_pull_through",
+    "name": "Cable Pull-Through",
+    "aliases": [
+      "low cable hip hinge"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_core"
+    ],
+    "instructions": "Face away from a low cable pulley with a rope passing between your legs. Step forward, hinge back at the hips, and extend the hips to stand tall.",
+    "cautions": "Check the rope and attachment first; avoid pulling the cable with your arms or stepping on it."
+  },
+  {
+    "id": "exercise_bodyweight_glute_bridge",
+    "name": "Bodyweight Glute Bridge",
+    "aliases": [
+      "floor glute bridge",
+      "hip bridge"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Lie on your back with knees bent and feet flat. Press through your feet to lift your hips, pause briefly, then lower them gently.",
+    "cautions": "Lift through the hips rather than arching the lower back; stop if the movement feels uncomfortable."
+  },
+  {
+    "id": "exercise_single_leg_glute_bridge",
+    "name": "Single-Leg Glute Bridge",
+    "aliases": [
+      "one-leg bridge"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Lie on your back with one foot planted and one leg lifted. Press through the planted foot to lift your hips, lower slowly, and switch sides.",
+    "cautions": "Keep the pelvis relatively level and return to a two-foot bridge if you cannot control the motion."
+  },
+  {
+    "id": "exercise_barbell_hip_thrust",
+    "name": "Barbell Hip Thrust",
+    "aliases": [
+      "weighted hip thrust"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Position your upper back against a secured bench and place a padded bar over your hips. With feet planted, lift your hips, then lower them under control.",
+    "cautions": "Secure the bench against movement, pad the bar, and use a load you can position and remove safely."
+  },
+  {
+    "id": "exercise_dumbbell_hip_thrust",
+    "name": "Dumbbell Hip Thrust",
+    "aliases": [
+      "dumbbell bench hip thrust"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Rest your upper back on a stable bench and hold a dumbbell securely over your hips. Drive through flat feet to raise your hips, then lower slowly.",
+    "cautions": "Keep the dumbbell secured by your hands and avoid extending your spine to gain extra height."
+  },
+  {
+    "id": "exercise_cable_glute_kickback",
+    "name": "Cable Glute Kickback",
+    "aliases": [
+      "cable hip extension"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Attach a fitted ankle cuff to a low pulley. Hold a stable support and move the attached leg backward at the hip, then return slowly.",
+    "cautions": "Check the cuff and cable connection. Keep your torso still rather than swinging the leg or arching your back."
+  },
+  {
+    "id": "exercise_machine_leg_press",
+    "name": "Machine Leg Press",
+    "aliases": [
+      "leg press",
+      "sled leg press"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Adjust the seat and place both feet securely on the sled platform. Release the lock as designed, lower by bending the hips and knees, then press the platform away.",
+    "cautions": "Learn the release and safety stops before loading; limit depth so your pelvis stays supported."
+  },
+  {
+    "id": "exercise_single_leg_machine_leg_press",
+    "name": "Single-Leg Machine Leg Press",
+    "aliases": [
+      "unilateral leg press"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Set up on a leg press that permits single-leg use. Place one foot securely on the platform, press away and return slowly through a comfortable range.",
+    "cautions": "Follow the machine manufacturer’s guidance for unilateral use and begin with manageable resistance."
+  },
+  {
+    "id": "exercise_machine_hack_squat",
+    "name": "Machine Hack Squat",
+    "aliases": [
+      "hack squat sled",
+      "hack squat machine"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Step into the machine with your back and shoulders against the pads. Release the sled lock, bend your knees and hips, then press through your feet to rise.",
+    "cautions": "Know the safety catches before use and select foot placement that permits comfortable knee movement."
+  },
+  {
+    "id": "exercise_machine_leg_extension",
+    "name": "Machine Leg Extension",
+    "aliases": [
+      "seated leg extension"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Sit with your knee joints aligned with the machine pivot and the roller above your ankles. Straighten your legs smoothly, pause, then lower the resistance.",
+    "cautions": "Adjust the pads before starting. Do not swing the weight or force the end of your knee range."
+  },
+  {
+    "id": "exercise_machine_seated_leg_curl",
+    "name": "Machine Seated Leg Curl",
+    "aliases": [
+      "seated hamstring curl"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Adjust the seat, thigh restraint, and lower-leg roller. Bend your knees to pull the roller backward, then straighten the legs slowly.",
+    "cautions": "Align knees with the pivot, keep your pelvis supported, and stop at a comfortable range."
+  },
+  {
+    "id": "exercise_machine_lying_leg_curl",
+    "name": "Machine Lying Leg Curl",
+    "aliases": [
+      "prone leg curl",
+      "lying hamstring curl"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Lie on the pad with the roller above the heels and knees aligned to the machine. Bend your knees to draw the roller upward, then lower with control.",
+    "cautions": "Avoid lifting your hips off the pad; adjust the roller and use resistance you can lower steadily."
+  },
+  {
+    "id": "exercise_machine_standing_leg_curl",
+    "name": "Machine Standing Leg Curl",
+    "aliases": [
+      "standing hamstring curl"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Stand in a leg curl machine and position the working lower leg beneath its roller as designed. Bend that knee to move the roller, then return slowly and switch sides.",
+    "cautions": "Use the support grips and align yourself according to the machine’s instructions."
+  },
+  {
+    "id": "exercise_machine_hip_abduction",
+    "name": "Machine Hip Abduction",
+    "aliases": [
+      "seated hip abductor"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Sit in the hip abduction machine with pads against the outer thighs. Move your knees apart smoothly, pause, then allow them to return under control.",
+    "cautions": "Set a comfortable starting width and avoid leaning or bouncing against the pads."
+  },
+  {
+    "id": "exercise_machine_hip_adduction",
+    "name": "Machine Hip Adduction",
+    "aliases": [
+      "seated hip adductor"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Sit with the pads against your inner thighs and start with legs apart within a comfortable range. Bring your knees toward one another, then reopen slowly.",
+    "cautions": "Choose a moderate starting spread and do not allow the resistance to force a wider range."
+  },
+  {
+    "id": "exercise_cable_standing_hip_abduction",
+    "name": "Cable Standing Hip Abduction",
+    "aliases": [
+      "standing cable hip abduction"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Attach an ankle cuff to a low cable and stand sideways with the cuff on the outer leg. Hold a support, move that leg outward, then return it close to the starting position.",
+    "cautions": "Use a secure cuff and keep your trunk relatively still; avoid swinging or twisting into the cable."
+  },
+  {
+    "id": "exercise_cable_standing_hip_adduction",
+    "name": "Cable Standing Hip Adduction",
+    "aliases": [
+      "standing cable hip adduction"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Stand sideways to a low pulley with a cuff on the leg nearer the machine. Hold a support, bring that leg toward your midline, then return it outward slowly.",
+    "cautions": "Leave clearance for the standing foot and avoid pulling the leg beyond a comfortable range."
+  },
+  {
+    "id": "exercise_standing_bodyweight_calf_raise",
+    "name": "Standing Bodyweight Calf Raise",
+    "aliases": [
+      "standing heel raise",
+      "double leg calf raise"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Stand with feet flat and use a stable support if needed. Rise onto the balls of the feet, pause briefly, then lower the heels under control.",
+    "cautions": "Avoid bouncing and use a flat surface while learning the movement."
+  },
+  {
+    "id": "exercise_machine_seated_calf_raise",
+    "name": "Machine Seated Calf Raise",
+    "aliases": [
+      "seated calf press"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Sit with the thigh pad positioned as designed and the balls of your feet on the footplate. Lift your heels, then lower them smoothly to a comfortable range.",
+    "cautions": "Check the locking mechanism before loading; keep your feet securely on the platform."
+  },
+  {
+    "id": "exercise_machine_standing_calf_raise",
+    "name": "Machine Standing Calf Raise",
+    "aliases": [
+      "standing machine heel raise"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Stand in the calf machine with your shoulders beneath its pads and feet securely positioned. Rise onto the forefeet and lower your heels with control.",
+    "cautions": "Set the machine height and safety stops correctly; avoid dropping sharply into a deep stretch."
+  },
+  {
+    "id": "exercise_single_leg_calf_raise",
+    "name": "Single-Leg Calf Raise",
+    "aliases": [
+      "one-leg heel raise"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Stand on one foot near a support, lift its heel smoothly, then lower it to the starting position. Repeat on the other foot.",
+    "cautions": "Keep a hand near a support and avoid twisting the ankle as you rise."
+  },
+  {
+    "id": "exercise_wall_supported_toe_raise",
+    "name": "Wall-Supported Toe Raise",
+    "aliases": [
+      "tibialis raise",
+      "standing dorsiflexion raise"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Lean lightly against a wall with feet slightly forward and heels planted. Lift your toes and forefeet toward your shins, then lower them slowly.",
+    "cautions": "Keep the heel contact stable and do not force the ankle into an uncomfortable angle."
+  },
+  {
+    "id": "exercise_knee_to_wall_ankle_mobilization",
+    "name": "Knee-to-Wall Ankle Mobilization",
+    "aliases": [
+      "ankle dorsiflexion drill",
+      "ankle rocks"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "mobility",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Face a wall with one foot forward. Keeping its heel down, gently move the knee toward the wall and return. Adjust foot distance to a comfortable range.",
+    "cautions": "Avoid forcing the knee or ankle into discomfort and use the wall for balance."
+  },
+  {
+    "id": "exercise_stationary_cycling",
+    "name": "Stationary Cycling",
+    "aliases": [
+      "exercise bike",
+      "indoor cycling",
+      "stationary bike"
+    ],
+    "equipment": "equipment_machine",
+    "category": "cardio",
+    "difficulty": "beginner",
+    "load_mode": "timed",
+    "primary": [
+      "muscle_legs"
+    ],
+    "secondary": [],
+    "instructions": "Adjust the stationary bike seat and foot placement. Pedal at a comfortable pace against manageable resistance, then slow gradually before stopping.",
+    "cautions": "Check the seat and pedal setup; stop if you feel unwell and seek appropriate help if symptoms persist."
+  }
+]

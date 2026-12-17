@@ -6,6 +6,7 @@ import '../core/database/app_database.dart';
 import '../core/repositories/onboarding_repository.dart';
 import '../core/repositories/settings_repository.dart';
 import '../features/foundation/home_screen.dart';
+import '../features/exercises/exercise_screens.dart';
 import '../features/foundation/preferences_screen.dart';
 import '../features/foundation/setup_screens.dart';
 import 'screen_registry.dart';
@@ -69,7 +70,12 @@ class _FitManShellState extends State<FitManShell> {
           final required = _destination(_stage.value);
           return path == required ? null : required;
         }
-        return path == _home || path == _settings ? null : _home;
+        return path == _home ||
+                path == _settings ||
+                path == '/exercises' ||
+                RegExp(r'^/exercise/[^/]+$').hasMatch(path)
+            ? null
+            : _home;
       },
       routes: [
         GoRoute(
@@ -90,6 +96,21 @@ class _FitManShellState extends State<FitManShell> {
               await _onboarding.markIntroSeen(false);
               if (mounted) _stage.value = SetupStage.introduction;
             },
+          ),
+        ),
+        GoRoute(
+          path: screenRoutes['S08']!,
+          builder: (context, state) => ExerciseLibraryScreen(
+            database: widget.database,
+            onOpen: (id) =>
+                context.push('/exercise/${Uri.encodeComponent(id)}'),
+          ),
+        ),
+        GoRoute(
+          path: screenRoutes['S09']!,
+          builder: (context, state) => ExerciseDetailScreen(
+            database: widget.database,
+            id: state.pathParameters['id']!,
           ),
         ),
         StatefulShellRoute.indexedStack(
@@ -126,6 +147,7 @@ class _FitManShellState extends State<FitManShell> {
                   builder: (context, state) => HomeScreen(
                     database: widget.database,
                     onProfile: () => context.go(_settings),
+                    onExercises: () => context.push('/exercises'),
                   ),
                 ),
               ],

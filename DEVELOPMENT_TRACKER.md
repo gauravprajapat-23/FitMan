@@ -1,7 +1,7 @@
 # GymForge — Development Tracker
 
 **Version:** 1.0 · **Date:** 18 December 2026 · **Source of truth:** GymForge_PRD.md  
-**State:** GF-P02 implemented and host-verified (15 Flutter + 14 Python tests; clean analysis). Owner explicitly directed Android build/native device verification to stop and GF-P02 to proceed on 18 December 2026. G1 Android acceptance remains deferred and unpassed; see docs/verification/GF-P02.md.  
+**State:** GF-P03 exercise library implemented and host-verified (24 Flutter + 18 Python tests; clean analysis). 150 original draft exercises; independent content review and exercise-specific movement illustrations remain pending. Android builds/native verification remain deferred by owner; see docs/verification/GF-P03.md.  
 **Scope lock:** Exactly 16 app-owned screens S01–S16; Android-first Flutter; SQLite/Drift; no backend, online database, login or paid API. Ads and Play Billing are optional network-dependent services.
 
 ## 1. Operating rules
@@ -63,14 +63,14 @@ GF-P00 planning baseline established; GF-P01 source implementation began. Zero p
 
 | Task ID | Work item | Dependencies | Acceptance evidence | Status |
 |---|---|---|---|---|
-| GF-P03-01 | Define taxonomy and stable catalog IDs | P01, P00-04 | Equipment, muscle links, roles, load modes, aliases schema; validation tool rejects duplicates | TODO |
-| GF-P03-02 | Curate 150–200 exercise records | P03-01 | At least 150 approved entries; each has instructions, caution metadata, source and reviewer; versioned manifest | TODO |
-| GF-P03-03 | Produce/license offline illustrations | P03-02 | Original/licensed assets, attribution and alt text; checksum/size verification; no remote URLs | TODO |
-| GF-P03-04 | Bundle and seed catalog | P03-02, P03-03 | Idempotent migration, archive not delete, all asset paths resolve; dataset count/license report | TODO |
-| GF-P03-05 | Search and filter DAO | P03-04 | Normalized aliases, muscle/equipment/category intersections, paging and benchmark on target fixture | TODO |
-| GF-P03-06 | Exercise Library S08 | P03-05 | Offline search/empty/filter clear, list selection and custom creation sheet; AC-S08 | TODO |
-| GF-P03-07 | Exercise Details S09 and favorites | P03-06 | Responsive bundled image/alt, instructions, favorite persistence, picker return; history integrated P06; AC-S09 | TODO |
-| GF-P03-08 | Catalog review and regression | P03-04, P03-07 | Full manifest schema/license check, offline device search, invalid data graceful fallback; T01/T02 | TODO |
+| GF-P03-01 | Define taxonomy and stable catalog IDs | P01, P00-04 | Equipment, muscle links, roles, load modes, aliases schema; validation tool rejects duplicates | VERIFIED (host) |
+| GF-P03-02 | Curate 150–200 exercise records | P03-01 | At least 150 approved entries; each has instructions, caution metadata, source and reviewer; versioned manifest | PARTIAL — 150 drafts, review pending |
+| GF-P03-03 | Produce/license offline illustrations | P03-02 | Original/licensed assets, attribution and alt text; checksum/size verification; no remote URLs | PARTIAL — equipment art, movement art pending |
+| GF-P03-04 | Bundle and seed catalog | P03-02, P03-03 | Idempotent migration, archive not delete, all asset paths resolve; dataset count/license report | VERIFIED (host) |
+| GF-P03-05 | Search and filter DAO | P03-04 | Normalized aliases, muscle/equipment/category intersections, paging and benchmark on target fixture | VERIFIED (host) |
+| GF-P03-06 | Exercise Library S08 | P03-05 | Offline search/empty/filter clear, list selection and custom creation sheet; AC-S08 | VERIFIED (host) |
+| GF-P03-07 | Exercise Details S09 and favorites | P03-06 | Responsive bundled image/alt, instructions, favorite persistence, picker return; history integrated P06; AC-S09 | VERIFIED (host base) |
+| GF-P03-08 | Catalog review and regression | P03-04, P03-07 | Full manifest schema/license check, offline device search, invalid data graceful fallback; T01/T02 | PARTIAL — host checks pass, content/device gates pending |
 
 ### GF-P04 — Workout plans and routine builder
 **Exit:** S05/S06 functional; 15 reviewed offline templates; no history loss.
@@ -249,8 +249,8 @@ One row per app-owned screen; mark only after real-device acceptance (all start 
 | S05 Workout Plans | P04-04, P04-06 | AC-S05/T03 | TODO |
 | S06 Routine Builder | P04-05 | AC-S06/T03 | TODO |
 | S07 Active Workout | P05-05, P05-06 | AC-S07/T04 | TODO |
-| S08 Exercise Library | P03-06 | AC-S08/T01/T02 | TODO |
-| S09 Exercise Details | P03-07, P06-07 | AC-S09/T02/T05 | TODO |
+| S08 Exercise Library | P03-06 | AC-S08/T01/T02 | VERIFIED (host; content draft) |
+| S09 Exercise Details | P03-07, P06-07 | AC-S09/T02/T05 | IMPLEMENTED (host base) |
 | S10 Workout History | P06-05 | AC-S10/T03/T05 | TODO |
 | S11 Progress Analytics | P06-06, P10-06 | AC-S11/T05 | TODO |
 | S12 Body Tracker | P07-04 | AC-S12/T06 | TODO |
@@ -366,7 +366,7 @@ Read both files completely before editing. Start GF-P00 and verify repository ba
 | GF-P00 | 6 | 1 | IN PROGRESS |
 | GF-P01 | 10 | 0 | ANDROID ACCEPTANCE DEFERRED BY OWNER |
 | GF-P02 | 5 | 0 | HOST VERIFIED; device deferred |
-| GF-P03 | 8 | 0 | TODO |
+| GF-P03 | 8 | 0 | HOST VERIFIED; content/device gates pending |
 | GF-P04 | 7 | 0 | TODO |
 | GF-P05 | 8 | 0 | TODO |
 | GF-P06 | 8 | 0 | TODO |
@@ -442,3 +442,25 @@ that instruction. Resume deferred Android acceptance only on owner direction.
 Full evidence: docs/verification/GF-P02.md. 15/15 Flutter and 14/14 Python host
 tests pass, analyzer clean. No new app-owned screen IDs; S01/S02/S03/S04 and
 S16 (partial) exposed. Keep other destinations inaccessible until implemented.
+
+## GF-P03 — Offline exercise catalog and library verification
+
+Owner instruction: implement all eight tasks in parallel where possible, host
+tests only, no Android builds/native tests or CI. Implementation streams:
+three isolated 50-record content shards, seed/DAO, UI, integration/assets and
+consolidated verification. Content-review and release gates are not waived.
+
+| Task | Actual implementation / acceptance |
+|---|---|
+| GF-P03-01 | Stable IDs and existing taxonomy; normalized aliases, categories/difficulty/load modes, primary/secondary relationships; duplicate and invalid-data validation. |
+| GF-P03-02 | 150 original draft records (50 upper, 50 lower, 50 core/arms), original text and cautions; no independent reviewer approval claimed. Release requires review of each record. |
+| GF-P03-03 | 5 original equipment PNG illustrations, offline packaged and checksummed, accessible alt text; not movement demonstrations. Exercise-specific technique illustrations/review pending. |
+| GF-P03-04 | Versioned manifest, checksum verification, transaction validation/upsert/archival, protects custom records/history and favorites; no schema migration. |
+| GF-P03-05 | Normalized alias search, literal parameter binding, muscle/equipment/category intersections, favorites and deterministic paging. 30 host queries in 19 ms in final run, not a device benchmark. |
+| GF-P03-06 | S08 searchable library, filtering, clear/reset, paging, favorite toggles, custom exercise sheet, empty and error/retry states. Home link and onboarding route guard tested. |
+| GF-P03-07 | S09 local details, equipment image with alt/fallback, original draft instructions/cautions, muscles and favorites. Reusable picker callback tested; workout/history integration later. |
+| GF-P03-08 | 24/24 Flutter + 18/18 Python host checks, clean Dart analysis. Content approval and actual Android acceptance remain pending. |
+
+See docs/verification/GF-P03.md. The development build exposes 150 draft
+records, not a professionally approved exercise guide. No new screen IDs,
+network/API, backend, ads or billing. All 16 screen IDs remain locked.

@@ -41,7 +41,7 @@ void main() {
       );
       await waitFor(tester, find.text('Skip'));
       // Direct route attempt is guarded.
-      GoRouter.of(tester.element(find.text('Skip'))).go('/home');
+      GoRouter.of(tester.element(find.text('Skip'))).go('/exercises');
       await tester.pumpAndSettle();
       expect(find.text('Skip'), findsOneWidget);
       await tester.tap(find.text('Skip'));
@@ -147,6 +147,14 @@ void main() {
       await waitFor(tester, find.text('Synthetic session'));
       await insert;
       expect(find.text('No workouts logged yet'), findsNothing);
+      await tester.tap(find.widgetWithText(FilledButton, 'Exercise library'));
+      await waitFor(
+        tester,
+        find.text('No matching exercises. Try changing your filters.'),
+      );
+      expect(find.text('Exercise library'), findsOneWidget);
+      await tester.binding.handlePopRoute();
+      await waitFor(tester, find.text('Hi, Alex'));
       await tester.pumpWidget(const SizedBox.shrink());
       var closed = false;
       final closing = db.close().then((_) => closed = true);

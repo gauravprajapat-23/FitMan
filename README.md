@@ -2,7 +2,7 @@
 
 Offline-first Android gym companion. [Product baseline](GymForge_PRD.md) · [Development tracker](DEVELOPMENT_TRACKER.md) · [GF-P01B verification](docs/verification/GF-P01B.md).
 
-Development build only. Android host scaffold from Flutter 3.50.3 stable templates, provisional package com.gauravprajapat.fitman. Android 24+ proposed/36 compile target, Java 21 tested as installed. No backend, account, ads or fabricated fitness records. Dependency resolution, Drift generation, and host analysis/tests passed. GF-P02 includes offline onboarding, profile setup, dashboard base, and local preferences. Android APK/native device verification is paused by owner direction; see [GF-P02 verification](docs/verification/GF-P02.md).
+Development build only. Android host scaffold from Flutter 3.50.3 stable templates, provisional package com.gauravprajapat.fitman. Android 24+ proposed/36 compile target, Java 21 tested as installed. No backend, account, ads or fabricated fitness records. Dependency resolution, Drift generation, and host analysis/tests passed. GF-P03 includes offline onboarding, profile setup, dashboard base, local preferences, and a 150-record draft exercise library with search, filters, favorites and custom exercises. Draft exercise guidance requires independent review before release. Android APK/native device verification is paused by owner direction; see [GF-P03 verification](docs/verification/GF-P03.md).
 
 ## Local development
 

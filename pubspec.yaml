@@ -26,3 +26,5 @@ flutter:
   uses-material-design: true
   assets:
     - assets/catalog/taxonomy.json
+    - assets/catalog/exercise_manifest.json
+    - assets/catalog/illustrations/

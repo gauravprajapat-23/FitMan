@@ -8,6 +8,7 @@ import 'app/fitman_shell.dart';
 import 'core/database/app_database.dart';
 import 'core/repositories/onboarding_repository.dart';
 import 'core/database/taxonomy_seed.dart';
+import 'core/database/exercise_bundle.dart';
 import 'core/repositories/repositories.dart';
 
 void main() {
@@ -45,6 +46,7 @@ class _FitManAppState extends State<FitManApp> {
         candidate,
         await rootBundle.loadString('assets/catalog/taxonomy.json'),
       );
+      await ExerciseBundle.apply(candidate, rootBundle);
       final stage = await OnboardingRepository(candidate).stage();
       if (!mounted) {
         await candidate.close();
@@ -111,7 +113,7 @@ class _FitManAppState extends State<FitManApp> {
                     ),
                   ] else if (_failed) ...[
                     const Text(
-                      'Local storage could not be opened. Your records have not been reset.',
+                      'Local data could not be prepared. Your records have not been reset.',
                       textAlign: TextAlign.center,
                     ),
                     const SizedBox(height: 16),

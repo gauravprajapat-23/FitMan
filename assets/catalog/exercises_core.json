@@ -1,0 +1,952 @@
+[
+  {
+    "id": "exercise_standing_dumbbell_curl",
+    "name": "Standing Dumbbell Curl",
+    "aliases": [
+      "dumbbell biceps curl",
+      "standing bicep curl"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Stand tall with palms facing forward and elbows near the ribs. Bend the elbows to lift the dumbbells, then lower them smoothly.",
+    "cautions": "Choose a load that allows the torso to remain still; avoid swinging."
+  },
+  {
+    "id": "exercise_alternating_hammer_curl",
+    "name": "Alternating Hammer Curl",
+    "aliases": [
+      "neutral grip curl",
+      "hammer bicep curl"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Hold the dumbbells with palms facing inward. Curl one toward the shoulder without rotating the wrist, lower it, and alternate arms.",
+    "cautions": "Avoid leaning back or letting the wrist bend under load."
+  },
+  {
+    "id": "exercise_incline_dumbbell_curl",
+    "name": "Incline Dumbbell Curl",
+    "aliases": [
+      "incline bench curl",
+      "seated incline biceps curl"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Sit against a comfortably inclined bench with the arms hanging at the sides. Curl both dumbbells while keeping the upper arms steady, then lower with control.",
+    "cautions": "Use a comfortable shoulder range and avoid dropping the arms into a deep stretch."
+  },
+  {
+    "id": "exercise_concentration_curl",
+    "name": "Concentration Curl",
+    "aliases": [
+      "seated concentration curl",
+      "isolated dumbbell curl"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Sit with the feet planted and support the upper arm against the inner thigh. Curl the dumbbell toward the shoulder and lower it slowly before changing sides.",
+    "cautions": "Keep the shoulder relaxed and avoid pressing the elbow directly onto a painful point."
+  },
+  {
+    "id": "exercise_cross_body_hammer_curl",
+    "name": "Cross Body Hammer Curl",
+    "aliases": [
+      "pinwheel curl",
+      "cross chest hammer curl"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Hold the dumbbells with a neutral grip. Bend one elbow to bring the weight diagonally toward the opposite chest, then return and alternate.",
+    "cautions": "Keep the wrist straight and avoid rotating the torso to lift the weight."
+  },
+  {
+    "id": "exercise_dumbbell_preacher_curl",
+    "name": "Dumbbell Preacher Curl",
+    "aliases": [
+      "single arm preacher curl",
+      "preacher dumbbell curl"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Adjust the preacher bench so the upper arm rests comfortably against the pad. Bend the elbow to lift the dumbbell and return through a controlled range.",
+    "cautions": "Avoid forcing the elbow to its limit at the bottom; use a manageable weight."
+  },
+  {
+    "id": "exercise_reverse_dumbbell_curl",
+    "name": "Reverse Dumbbell Curl",
+    "aliases": [
+      "overhand dumbbell curl",
+      "pronated dumbbell curl"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Hold the dumbbells with palms down and elbows close to the torso. Curl them while keeping the knuckles aligned with the forearms, then lower.",
+    "cautions": "Use a lighter load than for a regular curl; stop if the wrist feels strained."
+  },
+  {
+    "id": "exercise_zottman_curl",
+    "name": "Zottman Curl",
+    "aliases": [
+      "rotating biceps curl",
+      "zottman dumbbell curl"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Curl the dumbbells with palms up. At the top, rotate the forearms gently to palms down, lower slowly, then turn them back.",
+    "cautions": "Choose a load you can control during the overhand descent; do not force wrist rotation."
+  },
+  {
+    "id": "exercise_standing_barbell_curl",
+    "name": "Standing Barbell Curl",
+    "aliases": [
+      "barbell biceps curl",
+      "straight bar curl"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Grip the bar with palms up and stand with the elbows near the ribs. Lift by bending the elbows, then lower the bar smoothly without rocking.",
+    "cautions": "Use a grip width comfortable for the wrists and avoid swinging the bar."
+  },
+  {
+    "id": "exercise_reverse_barbell_curl",
+    "name": "Reverse Barbell Curl",
+    "aliases": [
+      "overhand barbell curl",
+      "pronated bar curl"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Stand with an overhand grip on the bar and the elbows at the sides. Bend the elbows without lifting them forward, then lower steadily.",
+    "cautions": "Keep wrists in a comfortable neutral position and select a light load."
+  },
+  {
+    "id": "exercise_barbell_drag_curl",
+    "name": "Barbell Drag Curl",
+    "aliases": [
+      "drag biceps curl",
+      "bodyline barbell curl"
+    ],
+    "equipment": "equipment_barbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Hold a bar at the front of the thighs. Bend the elbows while allowing them to move gently behind the torso so the bar travels close to the body. Lower in the same path.",
+    "cautions": "Avoid shrugging or pushing the shoulders excessively backward."
+  },
+  {
+    "id": "exercise_low_cable_curl",
+    "name": "Low Cable Curl",
+    "aliases": [
+      "standing cable biceps curl",
+      "low pulley curl"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Attach a bar to the low pulley and face the machine. Hold the bar with palms up, curl toward the shoulders, then lower while keeping tension controlled.",
+    "cautions": "Stand far enough to clear the machine and do not let the stack slam."
+  },
+  {
+    "id": "exercise_single_arm_cable_curl",
+    "name": "Single Arm Cable Curl",
+    "aliases": [
+      "unilateral cable biceps curl",
+      "one arm pulley curl"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Fit a single handle to a low pulley. Hold it with one hand, stabilize the torso, and curl the handle toward the shoulder before lowering and switching arms.",
+    "cautions": "Check that the attachment is secured and do not twist the torso."
+  },
+  {
+    "id": "exercise_rope_cable_hammer_curl",
+    "name": "Rope Cable Hammer Curl",
+    "aliases": [
+      "rope biceps curl",
+      "neutral cable curl"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Fit a rope to a low pulley and hold the ends with palms facing each other. Flex the elbows to bring the rope upward, then extend them gradually.",
+    "cautions": "Avoid lifting the elbows high or jerking the cable."
+  },
+  {
+    "id": "exercise_machine_preacher_curl",
+    "name": "Machine Preacher Curl",
+    "aliases": [
+      "machine biceps curl",
+      "seated arm curl machine"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Adjust the seat and pad so the elbows align with the machine pivot. Grip the handles, curl through a comfortable range, and return slowly.",
+    "cautions": "Follow the machine setup guide and keep the arms supported without forcing full extension."
+  },
+  {
+    "id": "exercise_rope_triceps_pressdown",
+    "name": "Rope Triceps Pressdown",
+    "aliases": [
+      "rope pushdown",
+      "cable rope extension"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Attach a rope to a high pulley. With upper arms near the torso, straighten the elbows to press the rope down, then bend the elbows to return.",
+    "cautions": "Avoid using body weight to drive the handles and do not snap the elbows straight."
+  },
+  {
+    "id": "exercise_straight_bar_triceps_pressdown",
+    "name": "Straight Bar Triceps Pressdown",
+    "aliases": [
+      "bar pushdown",
+      "triceps cable pressdown"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Hold the high cable bar with an overhand grip. Keep the upper arms near the ribs as the elbows extend downward, then slowly return to the start.",
+    "cautions": "Use a comfortable grip and avoid leaning heavily over the bar."
+  },
+  {
+    "id": "exercise_overhead_cable_rope_extension",
+    "name": "Overhead Cable Rope Extension",
+    "aliases": [
+      "overhead rope triceps extension",
+      "cable overhead extension"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Face away from a suitably positioned pulley with the rope held behind the head. Stand in a stable stance and extend the elbows, then return through a comfortable bend.",
+    "cautions": "Keep the ribs stacked over the pelvis and use only pain-free shoulder and elbow range."
+  },
+  {
+    "id": "exercise_single_arm_reverse_grip_pressdown",
+    "name": "Single Arm Reverse Grip Pressdown",
+    "aliases": [
+      "underhand pushdown",
+      "supinated triceps pressdown"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Attach a single handle to a high pulley. Grip it palm up, keep the elbow close to the side, straighten the arm and return with control.",
+    "cautions": "Start lightly; do not force wrist rotation or allow the cable to pull the arm back abruptly."
+  },
+  {
+    "id": "exercise_lying_dumbbell_triceps_extension",
+    "name": "Lying Dumbbell Triceps Extension",
+    "aliases": [
+      "dumbbell skull crusher",
+      "lying elbow extension"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Lie on a stable bench and hold the dumbbells above the shoulders. Bend the elbows to lower the weights beside the head, then extend the elbows gently.",
+    "cautions": "Use a light load with a secure grip and make sure the weights clear the head throughout."
+  },
+  {
+    "id": "exercise_seated_dumbbell_overhead_triceps_extension",
+    "name": "Seated Dumbbell Overhead Triceps Extension",
+    "aliases": [
+      "seated overhead elbow extension",
+      "two hand dumbbell triceps extension"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Sit securely and hold one dumbbell above the head with both hands using a secure grip. Lower it behind the head by bending the elbows, then extend them.",
+    "cautions": "Avoid excessive lower-back arch and stop the descent before shoulder or elbow strain."
+  },
+  {
+    "id": "exercise_dumbbell_triceps_kickback",
+    "name": "Dumbbell Triceps Kickback",
+    "aliases": [
+      "bent over triceps kickback",
+      "dumbbell kickback"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [
+      "muscle_core"
+    ],
+    "instructions": "Support one hand on a bench if needed. Hinge at the hips, hold the other upper arm near the torso and extend the elbow, then return slowly.",
+    "cautions": "Keep the trunk supported and avoid swinging the upper arm."
+  },
+  {
+    "id": "exercise_machine_triceps_extension",
+    "name": "Machine Triceps Extension",
+    "aliases": [
+      "seated triceps extension",
+      "triceps machine"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Adjust the seat and arm pads to align the elbows with the machine pivot. Press the handles through a comfortable elbow extension and return slowly.",
+    "cautions": "Follow the machine's setup instructions and avoid hard locking of the elbows."
+  },
+  {
+    "id": "exercise_seated_dumbbell_wrist_curl",
+    "name": "Seated Dumbbell Wrist Curl",
+    "aliases": [
+      "forearm wrist curl",
+      "palms up wrist curl"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Sit and rest the forearms on the thighs with palms facing up. Hold the dumbbells securely, curl the wrists gently upward, then lower.",
+    "cautions": "Use small movements and light weights without forcing the wrist into a deep bend."
+  },
+  {
+    "id": "exercise_seated_reverse_wrist_curl",
+    "name": "Seated Reverse Wrist Curl",
+    "aliases": [
+      "wrist extension curl",
+      "palms down wrist curl"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_arms"
+    ],
+    "secondary": [],
+    "instructions": "Rest the forearms on the thighs with palms facing down and hold light dumbbells. Lift the knuckles by extending the wrists, then lower slowly.",
+    "cautions": "Keep the forearms supported and stop if wrist discomfort develops."
+  },
+  {
+    "id": "exercise_forearm_plank",
+    "name": "Forearm Plank",
+    "aliases": [
+      "elbow plank",
+      "front plank"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "timed",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Place the forearms on the floor with elbows under the shoulders and legs extended. Keep a comfortable straight line from shoulders through hips to heels while breathing naturally.",
+    "cautions": "Shorten the hold or lower the knees if the hips sag or the lower back becomes uncomfortable."
+  },
+  {
+    "id": "exercise_high_plank",
+    "name": "High Plank",
+    "aliases": [
+      "straight arm plank",
+      "top push-up hold"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "timed",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_shoulders",
+      "muscle_arms"
+    ],
+    "instructions": "Place the hands under the shoulders and extend the legs. Press gently into the floor and keep the trunk steady while breathing.",
+    "cautions": "Use an elevated stable surface if needed and avoid sinking into the shoulders."
+  },
+  {
+    "id": "exercise_side_plank",
+    "name": "Side Plank",
+    "aliases": [
+      "lateral plank",
+      "side bridge"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "timed",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Lie on one side with the elbow below the shoulder and legs stacked or staggered. Lift the hips until the body forms a comfortable line and hold while breathing.",
+    "cautions": "Keep the supporting shoulder comfortable; lower the knees for an easier position."
+  },
+  {
+    "id": "exercise_bent_knee_side_plank",
+    "name": "Bent Knee Side Plank",
+    "aliases": [
+      "modified side bridge",
+      "kneeling side plank"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "timed",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Lie on the side with knees bent and the elbow beneath the shoulder. Lift the hips until the shoulder, hip and knee align, then hold and lower.",
+    "cautions": "Keep the neck relaxed and do not press into a painful elbow or shoulder."
+  },
+  {
+    "id": "exercise_dead_bug",
+    "name": "Dead Bug",
+    "aliases": [
+      "supine opposite arm leg reach",
+      "deadbug"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_legs"
+    ],
+    "instructions": "Lie on the back with arms reaching up and knees bent above the hips. Slowly move one arm and the opposite leg away, return, and alternate without losing trunk control.",
+    "cautions": "Use a smaller range if the lower back lifts excessively; breathe throughout."
+  },
+  {
+    "id": "exercise_bird_dog",
+    "name": "Bird Dog",
+    "aliases": [
+      "quadruped opposite reach",
+      "bird-dog"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_back",
+      "muscle_legs"
+    ],
+    "instructions": "Start on hands and knees. Reach one arm forward and the opposite leg backward without shifting the hips, return, and alternate.",
+    "cautions": "Avoid reaching so far that the trunk twists or the lower back arches."
+  },
+  {
+    "id": "exercise_supine_heel_taps",
+    "name": "Supine Heel Taps",
+    "aliases": [
+      "dead bug heel taps",
+      "alternating heel lowering"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [],
+    "instructions": "Lie on the back with knees bent over the hips. Lower one heel toward the floor, return it, and repeat with the other leg while maintaining a steady trunk.",
+    "cautions": "Tap only as far as comfortable without arching the lower back."
+  },
+  {
+    "id": "exercise_reverse_crunch",
+    "name": "Reverse Crunch",
+    "aliases": [
+      "reverse abdominal crunch",
+      "hip curl"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [],
+    "instructions": "Lie on the back with knees bent. Draw the thighs toward the trunk and gently curl the pelvis a small distance from the floor, then return slowly.",
+    "cautions": "Avoid swinging the legs or using momentum to lift the hips."
+  },
+  {
+    "id": "exercise_abdominal_crunch",
+    "name": "Abdominal Crunch",
+    "aliases": [
+      "floor crunch",
+      "ab curl"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [],
+    "instructions": "Lie with feet planted and knees bent. Exhale as the upper back rises slightly from the floor, then lower with control.",
+    "cautions": "Do not pull on the head; use a small comfortable range."
+  },
+  {
+    "id": "exercise_bicycle_crunch",
+    "name": "Bicycle Crunch",
+    "aliases": [
+      "bicycle abs",
+      "alternating rotational crunch"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [],
+    "instructions": "Lie on the back with hands lightly supporting the head. Bring one shoulder toward the opposite bent knee while extending the other leg, then alternate slowly.",
+    "cautions": "Keep the neck relaxed and shorten the reach if the lower back strains."
+  },
+  {
+    "id": "exercise_standing_cable_pallof_press",
+    "name": "Standing Cable Pallof Press",
+    "aliases": [
+      "standing anti rotation press",
+      "pallof press"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_shoulders",
+      "muscle_arms"
+    ],
+    "instructions": "Stand sideways to a chest-height pulley and hold the handle at the sternum with both hands. Press forward without turning the torso, pause, and draw the hands back.",
+    "cautions": "Use a light load that does not pull the body sideways; repeat facing the other direction."
+  },
+  {
+    "id": "exercise_half_kneeling_cable_pallof_press",
+    "name": "Half Kneeling Cable Pallof Press",
+    "aliases": [
+      "kneeling anti rotation press",
+      "half kneeling pallof"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Kneel with one foot forward and the cable to the side at chest height. Press the handle away from the chest without rotating, then return slowly.",
+    "cautions": "Use a pad under the knee and choose a load that allows balance without twisting."
+  },
+  {
+    "id": "exercise_high_to_low_cable_wood_chop",
+    "name": "High To Low Cable Wood Chop",
+    "aliases": [
+      "downward cable chop",
+      "high cable rotation"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Stand sideways to a high pulley gripping the handle in both hands. Move it diagonally down across the body while turning the trunk and hips together, then return smoothly.",
+    "cautions": "Keep the range comfortable and allow the feet to pivot naturally rather than twisting fixed knees."
+  },
+  {
+    "id": "exercise_low_to_high_cable_wood_chop",
+    "name": "Low To High Cable Wood Chop",
+    "aliases": [
+      "upward cable chop",
+      "low cable rotation"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Stand beside a low pulley with both hands on the handle. Guide it diagonally up across the body while the hips and trunk rotate together, then lower slowly.",
+    "cautions": "Choose a light load and avoid forcing an overhead or end-range twist."
+  },
+  {
+    "id": "exercise_kneeling_cable_crunch",
+    "name": "Kneeling Cable Crunch",
+    "aliases": [
+      "rope abdominal crunch",
+      "kneeling ab cable crunch"
+    ],
+    "equipment": "equipment_cable",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "external",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [],
+    "instructions": "Kneel facing a high pulley with the rope held near the sides of the head. Curl the trunk gently toward the thighs and return to the starting position.",
+    "cautions": "Avoid pulling with the arms or forcing the neck down; select a manageable load."
+  },
+  {
+    "id": "exercise_machine_abdominal_crunch",
+    "name": "Machine Abdominal Crunch",
+    "aliases": [
+      "ab crunch machine",
+      "seated abdominal machine"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [],
+    "instructions": "Set the seat and pads according to the machine guide. Contract the abdominal muscles to curl the trunk through a controlled range, then return slowly.",
+    "cautions": "Check the setup and avoid jerky movement or uncomfortable spinal range."
+  },
+  {
+    "id": "exercise_captains_chair_knee_raise",
+    "name": "Captains Chair Knee Raise",
+    "aliases": [
+      "vertical knee raise",
+      "roman chair knee lift"
+    ],
+    "equipment": "equipment_machine",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_legs"
+    ],
+    "instructions": "Support the forearms on the pads with the back against the support. Lift bent knees toward the trunk, then lower them without swinging.",
+    "cautions": "Keep shoulders comfortably supported and stop if grip or support becomes insecure."
+  },
+  {
+    "id": "exercise_hanging_knee_raise",
+    "name": "Hanging Knee Raise",
+    "aliases": [
+      "hanging bent leg raise",
+      "pull-up bar knee tuck"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_legs",
+      "muscle_arms"
+    ],
+    "instructions": "Hang from a secure overhead bar with a comfortable grip. Bring the bent knees up toward the trunk, then lower slowly without swinging.",
+    "cautions": "Use a supported alternative if hanging strains the shoulders or grip cannot be maintained."
+  },
+  {
+    "id": "exercise_seated_knee_tuck",
+    "name": "Seated Knee Tuck",
+    "aliases": [
+      "bench knee tuck",
+      "seated ab tuck"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_legs"
+    ],
+    "instructions": "Sit on the edge of a stable bench and lightly support the body with the hands. Draw bent knees toward the trunk, then extend the legs through a comfortable range.",
+    "cautions": "Keep the bench stable and shorten the range if the lower back feels strained."
+  },
+  {
+    "id": "exercise_mountain_climber",
+    "name": "Mountain Climber",
+    "aliases": [
+      "running plank",
+      "alternating plank knee drive"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "cardio",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_legs",
+      "muscle_shoulders"
+    ],
+    "instructions": "Start in a high plank and bring one knee toward the chest. Return that foot and alternate sides at a controlled pace.",
+    "cautions": "Choose a pace that preserves stable shoulders and trunk; use a raised surface if helpful."
+  },
+  {
+    "id": "exercise_plank_shoulder_tap",
+    "name": "Plank Shoulder Tap",
+    "aliases": [
+      "alternating shoulder taps",
+      "high plank taps"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_shoulders",
+      "muscle_arms"
+    ],
+    "instructions": "Begin in a high plank with feet slightly wider than hip width. Lift one hand to touch the opposite shoulder, replace it, and alternate without rocking.",
+    "cautions": "Start with a wide stance and use a stable elevated surface if floor loading is uncomfortable."
+  },
+  {
+    "id": "exercise_dumbbell_suitcase_carry",
+    "name": "Dumbbell Suitcase Carry",
+    "aliases": [
+      "one arm loaded carry",
+      "unilateral dumbbell carry"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "distance",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_arms",
+      "muscle_legs"
+    ],
+    "instructions": "Hold one dumbbell at the side with the arm relaxed. Walk steadily while keeping the torso upright, set the weight down safely, and switch sides.",
+    "cautions": "Clear a walking path and use a load that does not cause leaning or loss of balance."
+  },
+  {
+    "id": "exercise_standing_dumbbell_side_bend",
+    "name": "Standing Dumbbell Side Bend",
+    "aliases": [
+      "lateral dumbbell bend",
+      "weighted side bend"
+    ],
+    "equipment": "equipment_dumbbell",
+    "category": "strength",
+    "difficulty": "beginner",
+    "load_mode": "external",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [],
+    "instructions": "Stand with a dumbbell in one hand and the feet planted. Bend slightly toward the loaded side and return upright without rotating, then repeat on the other side.",
+    "cautions": "Use a small controlled range and avoid heavy loading or end-range stretching."
+  },
+  {
+    "id": "exercise_side_plank_reach_through",
+    "name": "Side Plank Reach Through",
+    "aliases": [
+      "rotating side plank",
+      "thread through plank"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "advanced",
+    "load_mode": "bodyweight",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_shoulders"
+    ],
+    "instructions": "Start in a stable side plank with the free arm raised. Rotate gently to reach the free arm beneath the torso, then reopen the chest and reset.",
+    "cautions": "Use a shorter range or the static side plank if support or balance is difficult."
+  },
+  {
+    "id": "exercise_bear_plank",
+    "name": "Bear Plank",
+    "aliases": [
+      "quadruped hover",
+      "bear hold"
+    ],
+    "equipment": "equipment_bodyweight",
+    "category": "strength",
+    "difficulty": "intermediate",
+    "load_mode": "timed",
+    "primary": [
+      "muscle_core"
+    ],
+    "secondary": [
+      "muscle_shoulders",
+      "muscle_legs"
+    ],
+    "instructions": "Begin on hands and knees, with hands under shoulders and knees below hips. Lift the knees a small distance from the floor and maintain a steady trunk while breathing.",
+    "cautions": "Keep the hover low and brief enough to maintain control; lower the knees if wrist or back discomfort occurs."
+  }
+]
