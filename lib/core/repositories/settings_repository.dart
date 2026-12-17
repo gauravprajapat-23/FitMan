@@ -14,7 +14,7 @@ class Setting<T> {
   const Setting(this.key, this.defaultValue, this._encode, this._decode);
   final String key;
   final T defaultValue;
-  final Object Function(T) _encode;
+  final Object? Function(T) _encode;
   final T Function(Object?) _decode;
 }
 
@@ -44,6 +44,18 @@ class SettingsRepository {
     AppAppearance.system,
     (v) => v.name,
     (v) => _enum(AppAppearance.values, v, AppAppearance.system),
+  );
+  static final introSeen = Setting<bool>(
+    'onboarding.intro_seen',
+    false,
+    (v) => v,
+    (v) => v is bool ? v : false,
+  );
+  static final heightCm = Setting<double?>(
+    'profile.height_cm',
+    null,
+    (v) => v,
+    (v) => v is num && v.isFinite && v > 0 ? v.toDouble() : null,
   );
   static final onboardingComplete = Setting<bool>(
     'onboarding.complete',

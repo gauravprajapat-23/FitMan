@@ -4,7 +4,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
+import 'app/fitman_shell.dart';
 import 'core/database/app_database.dart';
+import 'core/repositories/onboarding_repository.dart';
 import 'core/database/taxonomy_seed.dart';
 import 'core/repositories/repositories.dart';
 
@@ -21,6 +23,7 @@ class FitManApp extends StatefulWidget {
 
 class _FitManAppState extends State<FitManApp> {
   AppDatabase? _database;
+  SetupStage? _stage;
   bool _loading = true;
   bool _failed = false;
 
@@ -42,11 +45,13 @@ class _FitManAppState extends State<FitManApp> {
         candidate,
         await rootBundle.loadString('assets/catalog/taxonomy.json'),
       );
+      final stage = await OnboardingRepository(candidate).stage();
       if (!mounted) {
         await candidate.close();
         return;
       }
       _database = candidate;
+      _stage = stage;
       setState(() => _loading = false);
     } catch (_) {
       await candidate?.close();
@@ -67,20 +72,19 @@ class _FitManAppState extends State<FitManApp> {
 
   @override
   Widget build(BuildContext context) {
-    final app = MaterialApp(
+    final database = _database;
+    final stage = _stage;
+    if (database != null && stage != null) {
+      return ProviderScope(
+        overrides: [databaseProvider.overrideWithValue(database)],
+        child: FitManShell(database: database, initialStage: stage),
+      );
+    }
+    return MaterialApp(
       title: 'FitMan',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF536B00)),
-        useMaterial3: true,
-      ),
-      darkTheme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xFFB6F500),
-          brightness: Brightness.dark,
-        ),
-        useMaterial3: true,
-      ),
+      theme: fitmanTheme(Brightness.light),
+      darkTheme: fitmanTheme(Brightness.dark),
       home: Scaffold(
         body: SafeArea(
           child: Center(
@@ -115,16 +119,6 @@ class _FitManAppState extends State<FitManApp> {
                       onPressed: _initialize,
                       child: const Text('Retry'),
                     ),
-                  ] else ...[
-                    const Text(
-                      'Local storage is ready.',
-                      textAlign: TextAlign.center,
-                    ),
-                    const SizedBox(height: 8),
-                    const Text(
-                      'Development foundation — onboarding and workout features are not available in this build.',
-                      textAlign: TextAlign.center,
-                    ),
                   ],
                 ],
               ),
@@ -133,12 +127,5 @@ class _FitManAppState extends State<FitManApp> {
         ),
       ),
     );
-    final database = _database;
-    return database == null
-        ? app
-        : ProviderScope(
-            overrides: [databaseProvider.overrideWithValue(database)],
-            child: app,
-          );
   }
 }

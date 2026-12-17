@@ -2,7 +2,7 @@
 
 Offline-first Android gym companion. [Product baseline](GymForge_PRD.md) · [Development tracker](DEVELOPMENT_TRACKER.md) · [GF-P01B verification](docs/verification/GF-P01B.md).
 
-Development build only. Android host scaffold from Flutter 3.50.3 stable templates, provisional package com.gauravprajapat.fitman. Android 24+ proposed/36 compile target, Java 21 tested as installed. No backend, account, ads or fabricated fitness records. Dependency resolution, Drift generation, and host analysis/tests passed. Android APK and device verification are pending; see [GF-P01C verification](docs/verification/GF-P01C.md).
+Development build only. Android host scaffold from Flutter 3.50.3 stable templates, provisional package com.gauravprajapat.fitman. Android 24+ proposed/36 compile target, Java 21 tested as installed. No backend, account, ads or fabricated fitness records. Dependency resolution, Drift generation, and host analysis/tests passed. GF-P02 includes offline onboarding, profile setup, dashboard base, and local preferences. Android APK/native device verification is paused by owner direction; see [GF-P02 verification](docs/verification/GF-P02.md).
 
 ## Local development
 
@@ -16,8 +16,8 @@ dart format lib test
 flutter analyze
 flutter test
 python3 -m unittest discover -s verification -v
-flutter build apk --debug
-flutter run
 ```
+
+Android APK building and native device checks are deferred until the owner resumes that work; the [Android acceptance runbook](docs/verification/GF-P01D-runbook.md) remains available.
 
 Never commit local.properties, signing keys or passwords. The default launcher art is for development only. Release signing deliberately unset; do not publish until all PRD gates are accepted. Android manifest disables cloud backup/device transfer of private app data; verify the merged manifest and real-device behavior. Secure-storage adapter is not full database encryption. pubspec.lock and generated Drift code are checked in; regenerate after schema changes.

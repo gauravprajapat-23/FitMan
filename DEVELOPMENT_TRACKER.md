@@ -1,7 +1,7 @@
 # GymForge — Development Tracker
 
 **Version:** 1.0 · **Date:** 18 December 2026 · **Source of truth:** GymForge_PRD.md  
-**State:** GF-P01D host verification passed (clean analysis, 9 Flutter + 14 Python tests). Gradle connectivity partially recovered; Android APK/device acceptance remains blocked. See docs/verification/GF-P01D.md.  
+**State:** GF-P02 implemented and host-verified (15 Flutter + 14 Python tests; clean analysis). Owner explicitly directed Android build/native device verification to stop and GF-P02 to proceed on 18 December 2026. G1 Android acceptance remains deferred and unpassed; see docs/verification/GF-P02.md.  
 **Scope lock:** Exactly 16 app-owned screens S01–S16; Android-first Flutter; SQLite/Drift; no backend, online database, login or paid API. Ads and Play Billing are optional network-dependent services.
 
 ## 1. Operating rules
@@ -48,15 +48,15 @@ GF-P00 planning baseline established; GF-P01 source implementation began. Zero p
 | GF-P01-10 | Run foundation checks and Android smoke | P01-03, P01-06, P01-09 | flutter analyze/test/build apk --debug successful; physical/emulator offline install and restart documented; T01 | BLOCKED |
 
 ### GF-P02 — Onboarding, profile and dashboard skeleton
-**Exit:** S02/S03 complete; S04 shell binds local data, later features integrated in P06/P08/P09.
+**Exit:** S02/S03 complete; S04 shell binds local data, later features integrated in P06/P08/P09. Owner-authorized development exception: proceed with host verification while G1 Android checks are deferred (not a release gate waiver).
 
 | Task ID | Work item | Dependencies | Acceptance evidence | Status |
 |---|---|---|---|---|
-| GF-P02-01 | Onboarding S02 | P01 | Offline skip/continue, no login, 200% font, persistent progress; AC-S02 | TODO |
-| GF-P02-02 | Profile setup S03 | P01 | Optional fields, adult confirmation, valid minimal profile, unit/default saves; AC-S03 | TODO |
-| GF-P02-03 | Preferences repository and settings bindings | P01 | Typed settings and invalid-data recovery; theme/unit changes reactive, no value rewrites | TODO |
-| GF-P02-04 | Home dashboard S04 base | P02-02, P02-03 | Local profile, empty state, safe feature navigation as modules land; no invented stats; start/resume integrated P05 | TODO |
-| GF-P02-05 | Tab stacks and onboarding tests | P02-01, P02-02, P02-04 | Fresh/restart, back, tab state, route guards and error retry on Android; T02 partial | TODO |
+| GF-P02-01 | Onboarding S02 | P01 | Offline skip/continue, no login, 200% font, persistent progress; AC-S02 | VERIFIED (host) |
+| GF-P02-02 | Profile setup S03 | P01 | Optional fields, adult confirmation, valid minimal profile, unit/default saves; AC-S03 | VERIFIED (host) |
+| GF-P02-03 | Preferences repository and settings bindings | P01 | Typed settings and invalid-data recovery; theme/unit changes reactive, no value rewrites | VERIFIED (host) |
+| GF-P02-04 | Home dashboard S04 base | P02-02, P02-03 | Local profile, empty state, safe feature navigation as modules land; no invented stats; start/resume integrated P05 | VERIFIED (host base) |
+| GF-P02-05 | Tab stacks and onboarding tests | P02-01, P02-02, P02-04 | Fresh/restart, back, tab state, route guards and error retry on Android; T02 partial | PARTIAL / DEVICE DEFERRED |
 
 ### GF-P03 — Exercise master data and library
 **Exit:** S08/S09 complete; offline reviewed catalog and asset bundle. Content targets may not be fabricated.
@@ -243,9 +243,9 @@ One row per app-owned screen; mark only after real-device acceptance (all start 
 | Screen | Primary implementation task(s) | Acceptance test | Status |
 |---|---|---|---|
 | S01 Splash | P01-09 | AC-S01/T01 | TODO |
-| S02 Onboarding | P02-01 | AC-S02/T02 | TODO |
-| S03 Profile Setup | P02-02 | AC-S03/T02 | TODO |
-| S04 Home | P02-04, P05-07, P06-07, P08-06 | AC-S04/T02/T04/T06 | TODO |
+| S02 Onboarding | P02-01 | AC-S02/T02 | VERIFIED (host) |
+| S03 Profile Setup | P02-02 | AC-S03/T02 | VERIFIED (host) |
+| S04 Home | P02-04, P05-07, P06-07, P08-06 | AC-S04/T02/T04/T06 | IMPLEMENTED (base only) |
 | S05 Workout Plans | P04-04, P04-06 | AC-S05/T03 | TODO |
 | S06 Routine Builder | P04-05 | AC-S06/T03 | TODO |
 | S07 Active Workout | P05-05, P05-06 | AC-S07/T04 | TODO |
@@ -257,7 +257,7 @@ One row per app-owned screen; mark only after real-device acceptance (all start 
 | S13 Nutrition Tracker | P08-05 | AC-S13/T06 | TODO |
 | S14 Fitness Tools | P09-05 | AC-S14/T05 | TODO |
 | S15 Premium | P11-10 | AC-S15/T09 | TODO |
-| S16 Profile & Settings | P10-07, P10-08, P11-02 | AC-S16/T07/T11 | TODO |
+| S16 Profile & Settings | P10-07, P10-08, P11-02 | AC-S16/T07/T11 | PARTIAL (preferences subset) |
 
 ## 5. Test cases and release evidence
 
@@ -304,7 +304,7 @@ Actual test folders, device IDs, flavors and build script flags depend on implem
 | Gate | Required evidence | Decision |
 |---|---|---|
 | G0 Product lock | P00 decisions; owner accepts target audience, package, scope and monetization trade-offs (specific client-only risk formalized G4) | PENDING |
-| G1 Foundation | P01-10 real APK/device, migration/seed offline checks | PENDING |
+| G1 Foundation | P01-10 real APK/device, migration/seed offline checks | DEFERRED BY OWNER (not accepted) |
 | G2 Functional MVP | P13-09; all 16 acceptance checks and content provenance | PENDING |
 | G3 Reliability/privacy | P13-08; T01–T07/T10/T11/T13 with documented device results, no unresolved P0/P1 | PENDING |
 | G4 Monetization | P11-11 to 13 + P13-07; consent/SDK tests and owner acknowledges client-only purchase verification risks | PENDING |
@@ -364,8 +364,8 @@ Read both files completely before editing. Start GF-P00 and verify repository ba
 | Phase | Tasks | DONE | Overall |
 |---|---:|---:|---|
 | GF-P00 | 6 | 1 | IN PROGRESS |
-| GF-P01 | 10 | 0 | BLOCKED (APK/device acceptance) |
-| GF-P02 | 5 | 0 | TODO |
+| GF-P01 | 10 | 0 | ANDROID ACCEPTANCE DEFERRED BY OWNER |
+| GF-P02 | 5 | 0 | HOST VERIFIED; device deferred |
 | GF-P03 | 8 | 0 | TODO |
 | GF-P04 | 7 | 0 | TODO |
 | GF-P05 | 8 | 0 | TODO |
@@ -394,7 +394,7 @@ Read both files completely before editing. Start GF-P00 and verify repository ba
 | GF-P01B-07 | PARTIAL / BLOCKED | Dart formatting executed; 9 Python SQLite/config tests passed; Flutter analysis and Dart test suite require dependencies and generated code. |
 | GF-P01B-08 | BLOCKED | APK depends on P01B-03/04/07; adb reports no devices. No APK produced. |
 
-G1 is not accepted. Do not begin GF-P02 until dependencies, generator, compilation, debug build and Android smoke tests pass. Sub-batch tasks supplement the original 116 task register (not double-counted).
+Historical GF-P01B gate decision: G1 was not accepted and GF-P02 was locked. Superseded for development sequencing only by the owner decision below (GF-P02); Android acceptance remains unpassed. Sub-batch tasks supplement the original 116 task register (not double-counted).
 
 ## GF-P01C — Foundation completion and verification
 
@@ -406,7 +406,7 @@ G1 is not accepted. Do not begin GF-P02 until dependencies, generator, compilati
 | GF-P01C-04 | VERIFIED (host) | Flutter host suite: 9/9, including real-file reopen and unsupported-version non-destructive recovery; Python SQLite and Android source configuration suite: 9/9. |
 | GF-P01C-05 | BLOCKED | Verified Gradle 9.5.0 distribution; local assembleDebug failed resolving Flutter build plugin org.gradle.kotlin.kotlin-dsl:6.5.7 (Java network unreachable). No APK generated. |
 | GF-P01C-06 | PARTIAL | Real-file SQLite persistence passes on host. Prepared Android app-private database and secure-storage integration tests, no connected adb device; native Keystore, process restart and Android manifest verification not run. |
-| GF-P01C-07 | PARTIAL | Tracker and evidence updated; G1 remains pending because APK/device acceptance cannot be claimed. GF-P02 remains locked. |
+| GF-P01C-07 | PARTIAL | Tracker and evidence updated; G1 remains pending because APK/device acceptance cannot be claimed. GF-P02 was locked at this batch (superseded for development sequencing by owner direction in GF-P02 below). |
 
 Sources/evidence: docs/verification/GF-P01C.md. No CI, publishing or backend introduced.
 
@@ -420,6 +420,25 @@ Sources/evidence: docs/verification/GF-P01C.md. No CI, publishing or backend int
 | GF-P01D-03 | IMPLEMENTED, NOT DEVICE VERIFIED | Merged-manifest checker, five synthetic fixture tests passing. No merged Android manifest produced/inspected yet. |
 | GF-P01D-04 | BLOCKED | Existing on-device isolated SQLite and native secure-storage tests ready; adb device list empty. 9 host Flutter tests pass; no Android result. |
 | GF-P01D-05 | IMPLEMENTED, NOT DEVICE VERIFIED | Two-phase process-restart integration test with unique test fixture, secure namespace, PID and SQLite integrity verification; clean analysis, device execution pending. Actual application offline restart smoke test also pending. |
-| GF-P01D-06 | BLOCKED | G1 not accepted; GF-P02 remains locked. Local verification runbook and evidence recorded. |
+| GF-P01D-06 | BLOCKED | G1 not accepted; GF-P02 was locked at this batch (superseded for development sequencing by owner direction in GF-P02 below). Local verification runbook and evidence recorded. |
 
 Verification: docs/verification/GF-P01D.md and docs/verification/GF-P01D-runbook.md. Flutter host analysis clean, 9/9 host tests and 14/14 Python tests passed. No new screens, backend, online database, CI or release changes. Original 116 tasks unchanged; sub-batch tasks are tracked separately.
+
+## GF-P02 — Implementation evidence and owner-authorized sequencing exception
+
+Owner instruction, 18 December 2026: start GF-P02 and stop Android build and
+native device verification. This permits continued host-verified implementation
+only. No G1 acceptance claim, APK, device test, release or CI is authorized by
+that instruction. Resume deferred Android acceptance only on owner direction.
+
+| Task | Result / evidence |
+|---|---|
+| GF-P02-01 | S02 introduction/skip and explicit back persist intro progress; host widget test at 360×740 dp and 200% text; offline, no login. |
+| GF-P02-02 | S03 requires adult confirmation only; optional nickname, experience, goal, weight/height and units. Atomic profile/settings/completion; weight in body_measurements kg, height in typed profile.height_cm setting. Reopen, validation, rollback and duplicate-save tests pass. |
+| GF-P02-03 | S16 preference subset (system/light/dark, kg/lb, cm/in), live theme; malformed setting fallback; canonical values unchanged by preference changes. Full Settings/Profile features remain P10. |
+| GF-P02-04 | S04 real profile greeting, local goal, recent completed workouts and empty state, reactive query. No fabricated activity. Workout, progress, nutrition and start/resume actions deferred to assigned phases. |
+| GF-P02-05 | GoRouter stage guards; indexed Home/Profile tab shell, host back navigation and reactive theme tests; native tab lifecycle, device layout/error-retry verification deferred. |
+
+Full evidence: docs/verification/GF-P02.md. 15/15 Flutter and 14/14 Python host
+tests pass, analyzer clean. No new app-owned screen IDs; S01/S02/S03/S04 and
+S16 (partial) exposed. Keep other destinations inaccessible until implemented.
