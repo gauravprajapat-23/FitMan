@@ -1,12 +1,12 @@
 # GymForge — Development Tracker
 
 **Version:** 1.0 · **Date:** 17 December 2026 · **Source of truth:** GymForge_PRD.md  
-**State:** Not started. This tracker defines work, not completed implementation.  
+**State:** GF-P00 established; GF-P01 partially implemented, Flutter/Android verification blocked. See docs/verification/GF-P00-P01.md.  
 **Scope lock:** Exactly 16 app-owned screens S01–S16; Android-first Flutter; SQLite/Drift; no backend, online database, login or paid API. Ads and Play Billing are optional network-dependent services.
 
 ## 1. Operating rules
 
-- Start GF-P00, then foundation. Use a development branch (proposed `development/gymforge-foundation`); confirm repository and package with owner before writing. No CI, deployment, Play submission or public release without explicit authorization.
+- Start GF-P00, then foundation. Use a development branch (proposed `development/fitman-foundation`); confirm repository and package with owner before writing. No CI, deployment, Play submission or public release without explicit authorization.
 - Each task has unique ID GF-Pxx-nn, prerequisite IDs, acceptance evidence and status. All tasks initially **TODO**. Dependencies marked with phase IDs mean all mandatory tasks in that phase, including phase exit, are accepted. Each numbered task corresponds to the exact ID prefixed GF-; abbreviations Pxx-nn mean GF-Pxx-nn. Owner decisions are gates, not implied authorization.
 - Status workflow: TODO → READY → IN PROGRESS → IMPLEMENTED → VERIFIED → DONE. BLOCKED includes reason, owner/next action and impact; DEFERRED requires documented owner approval and does not bypass mandatory gates. IMPLEMENTED means code exists, not that device or production validation passed.
 - For every DONE task attach changed file paths, actual commands/exit codes, test evidence, commit/branch, verification date and reviewer. Never claim device tests, purchase sandbox, content approval or policy compliance without evidence. Keep personal data/test credentials out of commits.
@@ -15,7 +15,7 @@
 - P0 is mandatory unless owner explicitly replaces scope without violating core rules. P1 conditional features must either be fully tested or absent from release UI.
 
 ### Progress snapshot
-All tasks are TODO; zero phases accepted. Update after each batch (see summary at end for counts). Remaining stages: P00–P14.
+GF-P00 planning baseline established; GF-P01 source implementation began. Zero phases fully accepted pending owner decisions and toolchain verification. Update after each batch (see summary at end for counts). Remaining stages: P00–P14.
 
 ## 2. Work breakdown
 
@@ -24,28 +24,28 @@ All tasks are TODO; zero phases accepted. Update after each batch (see summary a
 
 | Task ID | Work item | Dependencies | Acceptance evidence | Status |
 |---|---|---|---|---|
-| GF-P00-01 | Establish repository, development branch, project naming | — | Owner-approved repo/branch; baseline commit recorded; provisional package distinguished from final | TODO |
-| GF-P00-02 | Approve PRD, screen map and adult general wellness audience | — | 16 IDs, scope exclusions, user flow and offline contract reviewed; decision record | TODO |
-| GF-P00-03 | Define free/premium feature matrix and commercial assumptions | P00-02 | Pricing/product/grace proposals documented; risk owner signoff pending G0; no hardcoded prices | TODO |
-| GF-P00-04 | Review catalog, illustration and food data provenance | P00-02 | Content source shortlist, licenses and reviewer responsibility recorded; no scraped proprietary assets | TODO |
-| GF-P00-05 | Technical decision records | P00-01, P00-02 | Flutter/Drift/Riverpod/router, schema and time/unit contracts, compatibility target, threat model, backup and SDK boundaries | TODO |
-| GF-P00-06 | Establish test/release strategy | P00-05 | Real-device matrix, fixtures, quality gates, signing and release approvals documented | TODO |
+| GF-P00-01 | Establish repository, development branch, project naming | — | Owner-approved repo/branch; baseline commit recorded; provisional package distinguished from final | DONE |
+| GF-P00-02 | Approve PRD, screen map and adult general wellness audience | — | 16 IDs, scope exclusions, user flow and offline contract reviewed; decision record | IMPLEMENTED |
+| GF-P00-03 | Define free/premium feature matrix and commercial assumptions | P00-02 | Pricing/product/grace proposals documented; risk owner signoff pending G0; no hardcoded prices | IMPLEMENTED |
+| GF-P00-04 | Review catalog, illustration and food data provenance | P00-02 | Content source shortlist, licenses and reviewer responsibility recorded; no scraped proprietary assets | BLOCKED |
+| GF-P00-05 | Technical decision records | P00-01, P00-02 | Flutter/Drift/Riverpod/router, schema and time/unit contracts, compatibility target, threat model, backup and SDK boundaries | IMPLEMENTED |
+| GF-P00-06 | Establish test/release strategy | P00-05 | Real-device matrix, fixtures, quality gates, signing and release approvals documented | IMPLEMENTED |
 
 ### GF-P01 — Flutter foundation, local database and offline initialization
 **Exit (G1):** clean static analysis, Android debug APK installed, offline first-launch and database integrity tests evidenced.
 
 | Task ID | Work item | Dependencies | Acceptance evidence | Status |
 |---|---|---|---|---|
-| GF-P01-01 | Create Flutter Android scaffold | P00 | Compatible toolchains, pinned lockfile, Android launch, flavors/config and gitignore; no mandatory credentials | TODO |
-| GF-P01-02 | Core theme, app shell, route register | P01-01 | 16 registered routes, no extra destinations; validated navigation contract; no fake completed features | TODO |
-| GF-P01-03 | Typed domain and unit/clock abstractions | P01-01 | Finite numeric validation, kg/lb cm/in conversions, UTC/local date helpers, injectable clock tests | TODO |
-| GF-P01-04 | Drift schema, entities, FKs and indexes | P01-03 | Implement all PRD tables/constraints; generated code compiles; foreign_keys enabled; single live index confirmed | TODO |
-| GF-P01-05 | Database migrations and connection lifecycle | P01-04 | Fresh and previous-version fixtures, migration transaction/rollback, WAL and busy handling; no destructive auto-reset | TODO |
+| GF-P01-01 | Create Flutter Android scaffold | P00 | Compatible toolchains, pinned lockfile, Android launch, flavors/config and gitignore; no mandatory credentials | BLOCKED |
+| GF-P01-02 | Core theme, app shell, route register | P01-01 | 16 registered routes, no extra destinations; validated navigation contract; no fake completed features | IN PROGRESS |
+| GF-P01-03 | Typed domain and unit/clock abstractions | P01-01 | Finite numeric validation, kg/lb cm/in conversions, UTC/local date helpers, injectable clock tests | IMPLEMENTED |
+| GF-P01-04 | Drift schema, entities, FKs and indexes | P01-03 | Implement all PRD tables/constraints; generated code compiles; foreign_keys enabled; single live index confirmed | IMPLEMENTED |
+| GF-P01-05 | Database migrations and connection lifecycle | P01-04 | Fresh and previous-version fixtures, migration transaction/rollback, WAL and busy handling; no destructive auto-reset | IN PROGRESS |
 | GF-P01-06 | Repositories and error mapping | P01-04 | Typed DAO boundaries, serialized writes, parameterized queries, transactional tests and actionable UI-facing errors | TODO |
-| GF-P01-07 | Versioned seed loader | P01-05, P00-04 | Idempotent checksums/upsert/archival; test fixtures load twice with identical counts; invalid seed rolls back | TODO |
-| GF-P01-08 | Platform storage/security foundation | P01-01 | Private dirs, secure storage adapter, redacted logs, backup exclusions, permissions baseline, no remote data service | TODO |
-| GF-P01-09 | Bootstrap S01 and recovery state | P01-02, P01-05, P01-07, P01-08 | Offline launch, no blocking SDK call; corrupt/migration error retry, retain previous data; AC-S01 | TODO |
-| GF-P01-10 | Run foundation checks and Android smoke | P01-03, P01-06, P01-09 | flutter analyze/test/build apk --debug successful; physical/emulator offline install and restart documented; T01 | TODO |
+| GF-P01-07 | Versioned seed loader | P01-05, P00-04 | Idempotent checksums/upsert/archival; test fixtures load twice with identical counts; invalid seed rolls back | IN PROGRESS |
+| GF-P01-08 | Platform storage/security foundation | P01-01 | Private dirs, secure storage adapter, redacted logs, backup exclusions, permissions baseline, no remote data service | IN PROGRESS |
+| GF-P01-09 | Bootstrap S01 and recovery state | P01-02, P01-05, P01-07, P01-08 | Offline launch, no blocking SDK call; corrupt/migration error retry, retain previous data; AC-S01 | IN PROGRESS |
+| GF-P01-10 | Run foundation checks and Android smoke | P01-03, P01-06, P01-09 | flutter analyze/test/build apk --debug successful; physical/emulator offline install and restart documented; T01 | BLOCKED |
 
 ### GF-P02 — Onboarding, profile and dashboard skeleton
 **Exit:** S02/S03 complete; S04 shell binds local data, later features integrated in P06/P08/P09.
@@ -363,8 +363,8 @@ Read both files completely before editing. Start GF-P00 and verify repository ba
 
 | Phase | Tasks | DONE | Overall |
 |---|---:|---:|---|
-| GF-P00 | 6 | 0 | TODO |
-| GF-P01 | 10 | 0 | TODO |
+| GF-P00 | 6 | 1 | IN PROGRESS |
+| GF-P01 | 10 | 0 | BLOCKED (toolchain) |
 | GF-P02 | 5 | 0 | TODO |
 | GF-P03 | 8 | 0 | TODO |
 | GF-P04 | 7 | 0 | TODO |
@@ -378,4 +378,4 @@ Read both files completely before editing. Start GF-P00 and verify repository ba
 | GF-P12 | 6 | 0 | TODO |
 | GF-P13 | 9 | 0 | TODO |
 | GF-P14 | 8 | 0 | TODO |
-| **Total** | **116** | **0** | **Not started** |
+| **Total** | **116** | **1** | **In progress** |
