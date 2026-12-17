@@ -1,7 +1,7 @@
 # GymForge — Development Tracker
 
-**Version:** 1.0 · **Date:** 17 December 2026 · **Source of truth:** GymForge_PRD.md  
-**State:** GF-P01C host verification passed (dependencies, Drift code generation, clean analysis, 9 Flutter + 9 Python tests). Android build/device acceptance remains blocked; see docs/verification/GF-P01C.md.  
+**Version:** 1.0 · **Date:** 18 December 2026 · **Source of truth:** GymForge_PRD.md  
+**State:** GF-P01D host verification passed (clean analysis, 9 Flutter + 14 Python tests). Gradle connectivity partially recovered; Android APK/device acceptance remains blocked. See docs/verification/GF-P01D.md.  
 **Scope lock:** Exactly 16 app-owned screens S01–S16; Android-first Flutter; SQLite/Drift; no backend, online database, login or paid API. Ads and Play Billing are optional network-dependent services.
 
 ## 1. Operating rules
@@ -364,7 +364,7 @@ Read both files completely before editing. Start GF-P00 and verify repository ba
 | Phase | Tasks | DONE | Overall |
 |---|---:|---:|---|
 | GF-P00 | 6 | 1 | IN PROGRESS |
-| GF-P01 | 10 | 0 | BLOCKED (toolchain) |
+| GF-P01 | 10 | 0 | BLOCKED (APK/device acceptance) |
 | GF-P02 | 5 | 0 | TODO |
 | GF-P03 | 8 | 0 | TODO |
 | GF-P04 | 7 | 0 | TODO |
@@ -409,3 +409,17 @@ G1 is not accepted. Do not begin GF-P02 until dependencies, generator, compilati
 | GF-P01C-07 | PARTIAL | Tracker and evidence updated; G1 remains pending because APK/device acceptance cannot be claimed. GF-P02 remains locked. |
 
 Sources/evidence: docs/verification/GF-P01C.md. No CI, publishing or backend introduced.
+
+
+## GF-P01D — Local Android acceptance
+
+| Task | Status | Actual evidence / remaining work |
+|---|---|---|
+| GF-P01D-01 | PARTIAL | NDK r28c installed and archive checksum matched; temporary Maven relay resolved previously failing Gradle plugin markers and transitive metadata. Complete Maven dependency closure not verified. |
+| GF-P01D-02 | BLOCKED | Local assembleDebug exited 124 after the 320-second limit while resolving dependencies. No APK produced. Finish dependency resolution, then build and record APK checksum. |
+| GF-P01D-03 | IMPLEMENTED, NOT DEVICE VERIFIED | Merged-manifest checker, five synthetic fixture tests passing. No merged Android manifest produced/inspected yet. |
+| GF-P01D-04 | BLOCKED | Existing on-device isolated SQLite and native secure-storage tests ready; adb device list empty. 9 host Flutter tests pass; no Android result. |
+| GF-P01D-05 | IMPLEMENTED, NOT DEVICE VERIFIED | Two-phase process-restart integration test with unique test fixture, secure namespace, PID and SQLite integrity verification; clean analysis, device execution pending. Actual application offline restart smoke test also pending. |
+| GF-P01D-06 | BLOCKED | G1 not accepted; GF-P02 remains locked. Local verification runbook and evidence recorded. |
+
+Verification: docs/verification/GF-P01D.md and docs/verification/GF-P01D-runbook.md. Flutter host analysis clean, 9/9 host tests and 14/14 Python tests passed. No new screens, backend, online database, CI or release changes. Original 116 tasks unchanged; sub-batch tasks are tracked separately.
