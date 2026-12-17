@@ -107,7 +107,7 @@ CREATE TABLE reminders(
  weekdays_mask INTEGER NOT NULL CHECK(weekdays_mask BETWEEN 1 AND 127), enabled INTEGER NOT NULL CHECK(enabled IN(0,1)),
  updated_at INTEGER NOT NULL
 );
-CREATE TABLE app_settings(key TEXT PRIMARY KEY, value_json TEXT NOT NULL, updated_at INTEGER NOT NULL);
+CREATE TABLE app_settings("key" TEXT PRIMARY KEY, value_json TEXT NOT NULL, updated_at INTEGER NOT NULL);
 CREATE TABLE purchase_entitlements(
  product_id TEXT PRIMARY KEY, display_state TEXT NOT NULL CHECK(display_state IN ('unknown','pending','observed','stale','inactive')),
  last_observed_at INTEGER, updated_at INTEGER NOT NULL

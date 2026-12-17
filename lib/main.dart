@@ -1,9 +1,12 @@
+// Flutter Material compatibility layer is retained for the supported SDK range.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'core/database/app_database.dart';
 import 'core/database/taxonomy_seed.dart';
+import 'core/repositories/repositories.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
@@ -47,11 +50,12 @@ class _FitManAppState extends State<FitManApp> {
       setState(() => _loading = false);
     } catch (_) {
       await candidate?.close();
-      if (mounted)
+      if (mounted) {
         setState(() {
           _loading = false;
           _failed = true;
         });
+      }
     }
   }
 
@@ -63,7 +67,7 @@ class _FitManAppState extends State<FitManApp> {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    final app = MaterialApp(
       title: 'FitMan',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
@@ -129,5 +133,12 @@ class _FitManAppState extends State<FitManApp> {
         ),
       ),
     );
+    final database = _database;
+    return database == null
+        ? app
+        : ProviderScope(
+            overrides: [databaseProvider.overrideWithValue(database)],
+            child: app,
+          );
   }
 }

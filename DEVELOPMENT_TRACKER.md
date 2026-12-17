@@ -1,7 +1,7 @@
 # GymForge — Development Tracker
 
 **Version:** 1.0 · **Date:** 17 December 2026 · **Source of truth:** GymForge_PRD.md  
-**State:** GF-P01B in progress. Flutter 3.50.3/Dart 3.14.3 and Android API 36 installed locally; Android template scaffold and typed repository/secure-storage sources added. Dependency resolution blocked; see docs/verification/GF-P01B.md.  
+**State:** GF-P01C host verification passed (dependencies, Drift code generation, clean analysis, 9 Flutter + 9 Python tests). Android build/device acceptance remains blocked; see docs/verification/GF-P01C.md.  
 **Scope lock:** Exactly 16 app-owned screens S01–S16; Android-first Flutter; SQLite/Drift; no backend, online database, login or paid API. Ads and Play Billing are optional network-dependent services.
 
 ## 1. Operating rules
@@ -38,8 +38,8 @@ GF-P00 planning baseline established; GF-P01 source implementation began. Zero p
 |---|---|---|---|---|
 | GF-P01-01 | Create Flutter Android scaffold | P00 | Compatible toolchains, pinned lockfile, Android launch, flavors/config and gitignore; no mandatory credentials | IN PROGRESS |
 | GF-P01-02 | Core theme, app shell, route register | P01-01 | 16 registered routes, no extra destinations; validated navigation contract; no fake completed features | IN PROGRESS |
-| GF-P01-03 | Typed domain and unit/clock abstractions | P01-01 | Finite numeric validation, kg/lb cm/in conversions, UTC/local date helpers, injectable clock tests | IMPLEMENTED |
-| GF-P01-04 | Drift schema, entities, FKs and indexes | P01-03 | Implement all PRD tables/constraints; generated code compiles; foreign_keys enabled; single live index confirmed | IMPLEMENTED |
+| GF-P01-03 | Typed domain and unit/clock abstractions | P01-01 | Finite numeric validation, kg/lb cm/in conversions, UTC/local date helpers, injectable clock tests | VERIFIED |
+| GF-P01-04 | Drift schema, entities, FKs and indexes | P01-03 | Implement all PRD tables/constraints; generated code compiles; foreign_keys enabled; single live index confirmed | VERIFIED |
 | GF-P01-05 | Database migrations and connection lifecycle | P01-04 | Fresh and previous-version fixtures, migration transaction/rollback, WAL and busy handling; no destructive auto-reset | IN PROGRESS |
 | GF-P01-06 | Repositories and error mapping | P01-04 | Typed DAO boundaries, serialized writes, parameterized queries, transactional tests and actionable UI-facing errors | IN PROGRESS |
 | GF-P01-07 | Versioned seed loader | P01-05, P00-04 | Idempotent checksums/upsert/archival; test fixtures load twice with identical counts; invalid seed rolls back | IN PROGRESS |
@@ -395,3 +395,17 @@ Read both files completely before editing. Start GF-P00 and verify repository ba
 | GF-P01B-08 | BLOCKED | APK depends on P01B-03/04/07; adb reports no devices. No APK produced. |
 
 G1 is not accepted. Do not begin GF-P02 until dependencies, generator, compilation, debug build and Android smoke tests pass. Sub-batch tasks supplement the original 116 task register (not double-counted).
+
+## GF-P01C — Foundation completion and verification
+
+| Task | Status | Actual evidence / remaining work |
+|---|---|---|
+| GF-P01C-01 | VERIFIED | Official package metadata/archive retrieval via temporary local relay; 101 downloaded hosted archives independently SHA-256 checked; canonical pub.dev lockfile normalized then offline resolver succeeded, including integration_test. |
+| GF-P01C-02 | VERIFIED | Drift 2.36.0 / drift_dev 2.36.0 generator succeeded; fixed keyword escaping for app_settings.key; generated source checked in. Removed obsolete sqlite3_flutter_libs duplicate native library dependency after sqlite3 v3 selection. |
+| GF-P01C-03 | VERIFIED (host) | Fixed nullable typed settings insert, database provider override and lint issues. Dart analyzer: no issues found. Android compilation still blocked. |
+| GF-P01C-04 | VERIFIED (host) | Flutter host suite: 9/9, including real-file reopen and unsupported-version non-destructive recovery; Python SQLite and Android source configuration suite: 9/9. |
+| GF-P01C-05 | BLOCKED | Verified Gradle 9.5.0 distribution; local assembleDebug failed resolving Flutter build plugin org.gradle.kotlin.kotlin-dsl:6.5.7 (Java network unreachable). No APK generated. |
+| GF-P01C-06 | PARTIAL | Real-file SQLite persistence passes on host. Prepared Android app-private database and secure-storage integration tests, no connected adb device; native Keystore, process restart and Android manifest verification not run. |
+| GF-P01C-07 | PARTIAL | Tracker and evidence updated; G1 remains pending because APK/device acceptance cannot be claimed. GF-P02 remains locked. |
+
+Sources/evidence: docs/verification/GF-P01C.md. No CI, publishing or backend introduced.

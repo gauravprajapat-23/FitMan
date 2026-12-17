@@ -9,7 +9,7 @@ part 'app_database.g.dart';
 
 @DriftDatabase(include: {'schema.drift'})
 class AppDatabase extends _$AppDatabase {
-  AppDatabase(QueryExecutor executor) : super(executor);
+  AppDatabase(super.executor);
 
   static Future<AppDatabase> open() async {
     final dir = await getApplicationSupportDirectory();

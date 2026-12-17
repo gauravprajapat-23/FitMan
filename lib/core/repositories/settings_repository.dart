@@ -79,7 +79,7 @@ class SettingsRepository {
         .into(_db.appSettings)
         .insertOnConflictUpdate(
           AppSettingsCompanion.insert(
-            key: setting.key,
+            key: Value(setting.key),
             valueJson: jsonEncode(setting._encode(value)),
             updatedAt: _now().toUtc().millisecondsSinceEpoch,
           ),

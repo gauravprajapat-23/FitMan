@@ -1,4 +1,3 @@
-import 'package:drift/drift.dart';
 import 'package:drift/native.dart';
 import 'package:fitman/core/database/app_database.dart';
 import 'package:fitman/core/database/taxonomy_seed.dart';
