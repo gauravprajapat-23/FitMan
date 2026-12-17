@@ -1,4 +1,5 @@
 import 'dart:io';
+
 import 'package:drift/drift.dart';
 import 'package:drift/native.dart';
 import 'package:path/path.dart' as p;
@@ -13,14 +14,16 @@ class AppDatabase extends _$AppDatabase {
   static Future<AppDatabase> open() async {
     final dir = await getApplicationSupportDirectory();
     final file = File(p.join(dir.path, 'fitman.sqlite'));
-    final database = AppDatabase(NativeDatabase.createInBackground(
-      file,
-      setup: (db) {
-        db.execute('PRAGMA foreign_keys = ON');
-        db.execute('PRAGMA busy_timeout = 5000');
-        db.execute('PRAGMA journal_mode = WAL');
-      },
-    ));
+    final database = AppDatabase(
+      NativeDatabase.createInBackground(
+        file,
+        setup: (db) {
+          db.execute('PRAGMA foreign_keys = ON');
+          db.execute('PRAGMA busy_timeout = 5000');
+          db.execute('PRAGMA journal_mode = WAL');
+        },
+      ),
+    );
     try {
       await database.customSelect('SELECT 1').getSingle();
       return database;
@@ -38,8 +41,12 @@ class AppDatabase extends _$AppDatabase {
     onCreate: (m) async {
       await transaction(() async {
         await m.createAll();
-        await customStatement("CREATE UNIQUE INDEX IF NOT EXISTS one_live_session ON workout_sessions((1)) WHERE status IN ('active','paused')");
-        await customStatement('CREATE UNIQUE INDEX IF NOT EXISTS goal_one_active ON fitness_goals(metric) WHERE active=1');
+        await customStatement(
+          "CREATE UNIQUE INDEX IF NOT EXISTS one_live_session ON workout_sessions((1)) WHERE status IN ('active','paused')",
+        );
+        await customStatement(
+          'CREATE UNIQUE INDEX IF NOT EXISTS goal_one_active ON fitness_goals(metric) WHERE active=1',
+        );
       });
     },
     onUpgrade: (m, from, to) async {

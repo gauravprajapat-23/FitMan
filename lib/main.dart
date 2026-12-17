@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+
 import 'core/database/app_database.dart';
 import 'core/database/taxonomy_seed.dart';
 
@@ -27,7 +28,10 @@ class _FitManAppState extends State<FitManApp> {
   }
 
   Future<void> _initialize() async {
-    setState(() { _loading = true; _failed = false; });
+    setState(() {
+      _loading = true;
+      _failed = false;
+    });
     AppDatabase? candidate;
     try {
       candidate = await AppDatabase.open();
@@ -43,7 +47,11 @@ class _FitManAppState extends State<FitManApp> {
       setState(() => _loading = false);
     } catch (_) {
       await candidate?.close();
-      if (mounted) setState(() { _loading = false; _failed = true; });
+      if (mounted)
+        setState(() {
+          _loading = false;
+          _failed = true;
+        });
     }
   }
 
@@ -58,8 +66,17 @@ class _FitManAppState extends State<FitManApp> {
     return MaterialApp(
       title: 'FitMan',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF536B00)), useMaterial3: true),
-      darkTheme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFFB6F500), brightness: Brightness.dark), useMaterial3: true),
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF536B00)),
+        useMaterial3: true,
+      ),
+      darkTheme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFFB6F500),
+          brightness: Brightness.dark,
+        ),
+        useMaterial3: true,
+      ),
       home: Scaffold(
         body: SafeArea(
           child: Center(
@@ -71,20 +88,39 @@ class _FitManAppState extends State<FitManApp> {
                 children: [
                   const Icon(Icons.fitness_center, size: 56),
                   const SizedBox(height: 16),
-                  Text('FitMan', textAlign: TextAlign.center, style: Theme.of(context).textTheme.headlineLarge),
+                  Text(
+                    'FitMan',
+                    textAlign: TextAlign.center,
+                    style: Theme.of(context).textTheme.headlineLarge,
+                  ),
                   const SizedBox(height: 24),
                   if (_loading) ...[
                     const Center(child: CircularProgressIndicator()),
                     const SizedBox(height: 16),
-                    const Text('Preparing local storage…', textAlign: TextAlign.center),
+                    const Text(
+                      'Preparing local storage…',
+                      textAlign: TextAlign.center,
+                    ),
                   ] else if (_failed) ...[
-                    const Text('Local storage could not be opened. Your records have not been reset.', textAlign: TextAlign.center),
+                    const Text(
+                      'Local storage could not be opened. Your records have not been reset.',
+                      textAlign: TextAlign.center,
+                    ),
                     const SizedBox(height: 16),
-                    FilledButton(onPressed: _initialize, child: const Text('Retry')),
+                    FilledButton(
+                      onPressed: _initialize,
+                      child: const Text('Retry'),
+                    ),
                   ] else ...[
-                    const Text('Local storage is ready.', textAlign: TextAlign.center),
+                    const Text(
+                      'Local storage is ready.',
+                      textAlign: TextAlign.center,
+                    ),
                     const SizedBox(height: 8),
-                    const Text('Development foundation — onboarding and workout features are not available in this build.', textAlign: TextAlign.center),
+                    const Text(
+                      'Development foundation — onboarding and workout features are not available in this build.',
+                      textAlign: TextAlign.center,
+                    ),
                   ],
                 ],
               ),

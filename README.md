@@ -1,13 +1,15 @@
 # FitMan
-Offline-first Android gym companion. Product baseline: [GymForge_PRD.md](GymForge_PRD.md). Active tracker: [DEVELOPMENT_TRACKER.md](DEVELOPMENT_TRACKER.md).
 
-## Foundation status
-Development only. Flutter/Dart and Android SDK were unavailable in the implementation workspace. Do not treat this as a working APK. The Drift generator and Android scaffolding must be run and verified before G1. No advertising, billing, networking, or fabricated exercise/food data is integrated.
+Offline-first Android gym companion. [Product baseline](GymForge_PRD.md) · [Development tracker](DEVELOPMENT_TRACKER.md) · [GF-P01B verification](docs/verification/GF-P01B.md).
 
-## Local verification
-Install compatible stable Flutter, Android SDK/JDK, and Python 3. From repository root:
+Development build only. Android host scaffold from Flutter 3.50.3 stable templates, provisional package com.gauravprajapat.fitman. Android 24+ proposed/36 compile target, Java 21 tested as installed. No backend, account, ads or fabricated fitness records. Dependency resolution, Drift generation, analysis, and APK verification are pending.
+
+## Local development
+
+Install a compatible Flutter SDK (3.50.3 tested as installed), Android SDK/API 36, required build tools/NDK and JDK. From repository root:
+
 ```sh
-flutter create --platforms=android --org com.gauravprajapat --project-name fitman --no-pub .
+flutter doctor -v
 flutter pub get
 dart run build_runner build --delete-conflicting-outputs
 dart format lib test
@@ -17,4 +19,5 @@ python3 -m unittest discover -s verification -v
 flutter build apk --debug
 flutter run
 ```
-Review generated Android manifest immediately: disable automatic backup/data extraction, set final app label and confirm provisional package com.gauravprajapat.fitman. Do not ship before privacy/security and device gates. Commit generated Android project, pubspec.lock and generated Drift code after successful verification; never commit local.properties or keys.
+
+Never commit local.properties, signing keys or passwords. The default launcher art is for development only. Release signing deliberately unset; do not publish until all PRD gates are accepted. Android manifest disables cloud backup/device transfer of private app data; verify the merged manifest and real-device behavior. Secure-storage adapter is not full database encryption. After successful generation, commit pubspec.lock and generated Drift code.

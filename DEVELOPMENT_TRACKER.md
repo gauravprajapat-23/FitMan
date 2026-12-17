@@ -1,7 +1,7 @@
 # GymForge — Development Tracker
 
 **Version:** 1.0 · **Date:** 17 December 2026 · **Source of truth:** GymForge_PRD.md  
-**State:** GF-P00 established; GF-P01 partially implemented, Flutter/Android verification blocked. See docs/verification/GF-P00-P01.md.  
+**State:** GF-P01B in progress. Flutter 3.50.3/Dart 3.14.3 and Android API 36 installed locally; Android template scaffold and typed repository/secure-storage sources added. Dependency resolution blocked; see docs/verification/GF-P01B.md.  
 **Scope lock:** Exactly 16 app-owned screens S01–S16; Android-first Flutter; SQLite/Drift; no backend, online database, login or paid API. Ads and Play Billing are optional network-dependent services.
 
 ## 1. Operating rules
@@ -36,12 +36,12 @@ GF-P00 planning baseline established; GF-P01 source implementation began. Zero p
 
 | Task ID | Work item | Dependencies | Acceptance evidence | Status |
 |---|---|---|---|---|
-| GF-P01-01 | Create Flutter Android scaffold | P00 | Compatible toolchains, pinned lockfile, Android launch, flavors/config and gitignore; no mandatory credentials | BLOCKED |
+| GF-P01-01 | Create Flutter Android scaffold | P00 | Compatible toolchains, pinned lockfile, Android launch, flavors/config and gitignore; no mandatory credentials | IN PROGRESS |
 | GF-P01-02 | Core theme, app shell, route register | P01-01 | 16 registered routes, no extra destinations; validated navigation contract; no fake completed features | IN PROGRESS |
 | GF-P01-03 | Typed domain and unit/clock abstractions | P01-01 | Finite numeric validation, kg/lb cm/in conversions, UTC/local date helpers, injectable clock tests | IMPLEMENTED |
 | GF-P01-04 | Drift schema, entities, FKs and indexes | P01-03 | Implement all PRD tables/constraints; generated code compiles; foreign_keys enabled; single live index confirmed | IMPLEMENTED |
 | GF-P01-05 | Database migrations and connection lifecycle | P01-04 | Fresh and previous-version fixtures, migration transaction/rollback, WAL and busy handling; no destructive auto-reset | IN PROGRESS |
-| GF-P01-06 | Repositories and error mapping | P01-04 | Typed DAO boundaries, serialized writes, parameterized queries, transactional tests and actionable UI-facing errors | TODO |
+| GF-P01-06 | Repositories and error mapping | P01-04 | Typed DAO boundaries, serialized writes, parameterized queries, transactional tests and actionable UI-facing errors | IN PROGRESS |
 | GF-P01-07 | Versioned seed loader | P01-05, P00-04 | Idempotent checksums/upsert/archival; test fixtures load twice with identical counts; invalid seed rolls back | IN PROGRESS |
 | GF-P01-08 | Platform storage/security foundation | P01-01 | Private dirs, secure storage adapter, redacted logs, backup exclusions, permissions baseline, no remote data service | IN PROGRESS |
 | GF-P01-09 | Bootstrap S01 and recovery state | P01-02, P01-05, P01-07, P01-08 | Offline launch, no blocking SDK call; corrupt/migration error retry, retain previous data; AC-S01 | IN PROGRESS |
@@ -379,3 +379,19 @@ Read both files completely before editing. Start GF-P00 and verify repository ba
 | GF-P13 | 9 | 0 | TODO |
 | GF-P14 | 8 | 0 | TODO |
 | **Total** | **116** | **1** | **In progress** |
+
+
+## GF-P01B — Foundation verification sub-batch (8 subtasks, tracked separately)
+
+| Task | Status | Evidence / remaining work |
+|---|---|---|
+| GF-P01B-01 | VERIFIED (toolchain install) | Flutter 3.50.3/Dart 3.14.3 release archive SHA-256 verified; Android API 36, build-tools 36.0.0 and platform tools archive checksums verified; Java 21. No attached device. |
+| GF-P01B-02 | IMPLEMENTED | Rendered the installed Flutter SDK Android Kotlin templates and copied its Gradle wrapper, added privacy configuration; static source tests pass. Flutter CLI generation stalled; build verification remains pending. |
+| GF-P01B-03 | BLOCKED | Dart pub online timed out during version lookups; offline exit 69 (build_runner absent), no lockfile. |
+| GF-P01B-04 | BLOCKED | Requires dependency resolution; no generated code. |
+| GF-P01B-05 | IMPLEMENTED | Typed singleton profile/settings repositories, streams, provider wiring contracts and unit tests; Flutter compilation pending. Other feature repositories will follow their phases. |
+| GF-P01B-06 | IMPLEMENTED | Platform secure storage adapter with non-destructive error behavior and Android backup exclusions; on-device encryption/Keystore verification pending. SQLite itself is not encrypted. |
+| GF-P01B-07 | PARTIAL / BLOCKED | Dart formatting executed; 9 Python SQLite/config tests passed; Flutter analysis and Dart test suite require dependencies and generated code. |
+| GF-P01B-08 | BLOCKED | APK depends on P01B-03/04/07; adb reports no devices. No APK produced. |
+
+G1 is not accepted. Do not begin GF-P02 until dependencies, generator, compilation, debug build and Android smoke tests pass. Sub-batch tasks supplement the original 116 task register (not double-counted).

@@ -1,6 +1,8 @@
 import 'dart:convert';
+
 import 'package:crypto/crypto.dart';
 import 'package:drift/drift.dart';
+
 import 'app_database.dart';
 
 /// Taxonomy only. Exercise/food data and templates are separate reviewed batches.
@@ -20,18 +22,22 @@ class TaxonomySeed {
       for (final row in rows) {
         final id = row['id'] as String;
         final name = row['name'] as String;
-        if (id.trim().isEmpty || name.trim().isEmpty ||
-            !seenIds.add(id) || !seenNames.add(name)) {
+        if (id.trim().isEmpty ||
+            name.trim().isEmpty ||
+            !seenIds.add(id) ||
+            !seenNames.add(name)) {
           throw const FormatException('Invalid or duplicate taxonomy entry');
         }
       }
       entries[key] = rows;
     }
     await db.transaction(() async {
-      final previous = await db.customSelect(
-        'SELECT version, checksum FROM seed_metadata WHERE content_key = ?',
-        variables: [Variable.withString(contentKey)],
-      ).getSingleOrNull();
+      final previous = await db
+          .customSelect(
+            'SELECT version, checksum FROM seed_metadata WHERE content_key = ?',
+            variables: [Variable.withString(contentKey)],
+          )
+          .getSingleOrNull();
       if (previous != null) {
         final oldVersion = previous.read<int>('version');
         if (oldVersion > version) throw StateError('Seed downgrade rejected');
@@ -56,7 +62,12 @@ class TaxonomySeed {
         'INSERT INTO seed_metadata(content_key,version,checksum,applied_at) '
         'VALUES (?,?,?,?) ON CONFLICT(content_key) DO UPDATE SET '
         'version=excluded.version,checksum=excluded.checksum,applied_at=excluded.applied_at',
-        [contentKey, version, digest, DateTime.now().toUtc().millisecondsSinceEpoch],
+        [
+          contentKey,
+          version,
+          digest,
+          DateTime.now().toUtc().millisecondsSinceEpoch,
+        ],
       );
     });
   }

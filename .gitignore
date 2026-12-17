@@ -13,3 +13,6 @@ android/key.properties
 *.keystore
 .env
 __pycache__/
+.flutter-plugins-dependencies
+android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+android/.kotlin/
